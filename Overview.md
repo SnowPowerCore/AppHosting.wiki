@@ -62,3 +62,19 @@ public class Startup : IAppStartup
         }
 }
 ```
+
+### Dependency injection (services)
+Just like `ASP.NET Core`, `AppHosting` includes a built-in dependency injection (DI) framework that makes configured services available throughout an app.
+Code to configure (or register) services is added to the `Startup.ConfigureServices` method.
+
+For example:
+```C#
+public void ConfigureServices(IServiceCollection services)
+{
+	services
+            .AddVisualProcessingCore();
+            .AddInfrastructure()
+            .AddCustomer()
+            .AddPayment();
+}
+```
