@@ -78,3 +78,6 @@ public void ConfigureServices(IServiceCollection services)
             .AddPayment();
 }
 ```
+
+### Page building
+`AppHosting` includes built-in mechanism providing fluent way to build your in-app pages. `AppHosting.Xamarin.Forms` gives you some pre-configured middleware extensions which you can consume.
