@@ -1,0 +1,64 @@
+# Basics
+## Project description
+This project aims to help you build a better architecture by delivering additional communication between `Xamarin.Forms` and `ASP.NET Core`-derived host. Please, head to [.NET Generic Host documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host) for more info about what is "host". If you need a better understanding of context here, please, read the entire **Fundamentals** section of [ASP.NET Core documentation](https://docs.microsoft.com/en-us/aspnet/core/getting-started).
+
+## Features introduction
+### Startup class
+The `Startup` class is where:
+
+* Services required by the app are configured.
+* The app's pages building pipeline is defined, as a series of middleware components.
+* The app's elements building pipeline is defined, as a series of middleware components.
+* The app's navigable pages added into the routing.
+
+Here's a sample `Startup` class:
+
+```C#
+public class Startup : IAppStartup
+{
+        public void ConfigureServices(IServiceCollection services)
+        {
+            services.AddVisualProcessingCore();
+
+            services
+                .AddSingleton<IApplicationService, ApplicationService>()
+                .AddSingleton<IAnalyticsService, AnalyticsService>()
+                .AddSingleton<ILanguageService, LanguageService>()
+                .AddSingleton<IMessageService, MessageService>()
+                .AddSingleton<ISettingsService, SettingsService>()
+
+                .AddSingleton<WelcomeViewModel>()
+
+                .AddSingleton<App>()
+                .AddSingleton<AppTabbedPage>();
+        }
+
+        public void ConfigurePage(IPageBuilder pageProcessing)
+        {
+            pageProcessing
+                .AssignPageAppearing()
+                .AssignPageDisappearing();
+
+            pageProcessing.ProcessPageElements();
+        }
+
+        public void ConfigureElement(IElementBuilder elementProcessing)
+        {
+            elementProcessing
+                .AssignBindingContext()
+                .AssignChildrenBindingContext();
+
+            elementProcessing
+                .AssignAttachedAsyncCommands()
+                .AssignAttachedCommands()
+                .AssignAsyncCommands()
+                .AssignCommands();
+        }
+
+        public void RegisterRoutes()
+        {
+            Routing.RegisterRoute("welcomePage", typeof(WelcomePage));
+            Routing.RegisterRoute("otherPage", typeof(OtherPage));
+        }
+}
+```
