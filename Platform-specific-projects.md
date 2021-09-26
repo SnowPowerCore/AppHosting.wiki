@@ -28,4 +28,5 @@ protected override async void OnCreate(Bundle savedInstanceState) { /*...*/ }
 var appHost = CreateMobileHostBuilder().Build();
 LoadApplication(
     await appHost.StartAsync<App>().ConfigureAwait(false));
-``` 
+```
+> You pass a generic type of your application class into the `Start*` method. In this case it's `App.xaml.cs`'s type.
