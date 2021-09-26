@@ -48,9 +48,11 @@ Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder`
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
 After managing `CreateDefaultAppBuilder` method, visit `FinishedLaunching` method and modify it as following:
-1. Append this method (before `return` statement) with the following:
+1. Append this method with the following:
 ```C#
 var appHost = CreateMobileHostBuilder().Build();
 LoadApplication(appHost.Start<App>());
+
+return base.FinishedLaunching(app, options);
 ```
 > You pass a generic type of your application class into the `Start` method. In this case it's `App.xaml.cs`'s type.
