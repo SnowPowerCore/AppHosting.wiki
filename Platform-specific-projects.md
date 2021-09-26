@@ -56,3 +56,23 @@ LoadApplication(appHost.Start<App>());
 return base.FinishedLaunching(app, options);
 ```
 > You pass a generic type of your application class into the `Start` method. In this case it's `App.xaml.cs`'s type.
+
+### Platform-specific service configuration
+Feel free to register your native services implementations by providing an additional delegate into the `ConfigureServices` method of `IAppHostBuilder`. An example of common services registered:
+```C#
+private void ConfigureNativeServices(IServiceCollection services)
+{
+	services.AddSingleton<ILocalizeService, LocalizeService>();
+	services.AddSingleton<IAppQuit, AppQuit>();
+	services.AddSingleton<IToast, Toast>();
+	services.AddSingleton<IKeyboard, Keyboard>();
+}
+```
+Then you can pass this method's delegate into the process of building you application host:
+```C#
+public IAppHostBuilder CreateMobileHostBuilder() =>
+	AppHost
+            //...
+            .ConfigureServices(ConfigureNativeServices)
+            //...
+```
