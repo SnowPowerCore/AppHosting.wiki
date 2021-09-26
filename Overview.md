@@ -132,4 +132,4 @@ Refer to the [ASP.NET Core overview - Host](https://docs.microsoft.com/en-us/asp
 Navigate to [Configuration](Configuration) page for information.
 
 ### Content root
-By default, `AppHosting` uses "Current directory" as a content root directory. Please, be aware that changing content root directory to anything else may lead to iOS version crashes.
+By default, `AppHosting` uses "Current directory" as a content root directory.
