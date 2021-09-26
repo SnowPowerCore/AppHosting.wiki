@@ -67,7 +67,7 @@ public class Startup : IAppStartup
 Just like `ASP.NET Core`, `AppHosting` includes a built-in dependency injection (DI) framework that makes configured services available throughout an app.
 Code to configure (or register) services is added to the `Startup.ConfigureServices` method.
 
-For example:
+Sample code:
 ```C#
 public void ConfigureServices(IServiceCollection services)
 {
@@ -81,3 +81,46 @@ public void ConfigureServices(IServiceCollection services)
 
 ### Page building
 `AppHosting` includes built-in mechanism providing fluent way to build your in-app pages. `AppHosting.Xamarin.Forms` gives you some pre-configured middleware extensions which you can consume.
+
+Example:
+```C#
+public void ConfigurePage(IPageBuilder pageProcessing)
+{
+	pageProcessing
+            .AssignPageAppearing()
+            .AssignPageDisappearing();
+
+        pageProcessing.ProcessPageElements();
+}
+```
+
+### Element building
+`AppHosting` also helps you determine how you want to setup elements on your page. `AppHosting.Xamarin.Forms` gives you some pre-configured middleware extensions which you can consume.
+
+Example:
+```C#
+public void ConfigureElement(IElementBuilder elementProcessing)
+{
+	elementProcessing
+            .AssignBindingContext()
+            .AssignChildrenBindingContext();
+
+        elementProcessing
+            .AssignAttachedAsyncCommands()
+            .AssignAttachedCommands()
+            .AssignAsyncCommands()
+            .AssignCommands();
+}
+```
+
+### Routes registration
+`AppHosting` provides a way for registration of pages.
+
+Example:
+```C#
+public void RegisterRoutes()
+{
+	Routing.RegisterRoute("welcomePage", typeof(WelcomePage));
+        Routing.RegisterRoute("otherPage", typeof(OtherPage));
+}
+```
