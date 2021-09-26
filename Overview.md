@@ -128,8 +128,26 @@ public void RegisterRoutes()
 ### Host
 Refer to the [ASP.NET Core overview - Host](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/#host) part. `AppHosting's` behaves the same, with some additional processing involved (page & element building mechanisms, routes registering).
 
+You can setup host initialization in your platform-specific project. Example of Android's `MainActivity.cs` host part:
+```C#
+protected override async void OnCreate(Bundle savedInstanceState)
+{
+	//...
+	var appHost = CreateMobileHostBuilder().Build();
+	LoadApplication(
+            await appHost.StartAsync<App>().ConfigureAwait(false));
+}
+
+public IAppHostBuilder CreateMobileHostBuilder() =>
+	AppHost
+            .CreateDefaultAppBuilder<Startup>(default)
+            .ConfigureServices(ConfigureNativeServices)
+            .UseAppVisualProcessor()
+            .UseLegacyTabbedNavigation();
+```
+
 ### Configuration
 Navigate to [Configuration](Configuration) page for information.
 
 ### Content root
-By default, `AppHosting` uses "Current directory" as a content root directory.
+By default, `AppHosting` uses current application directory as a content root directory.
