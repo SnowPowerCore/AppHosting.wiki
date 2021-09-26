@@ -68,7 +68,7 @@ private void ConfigureNativeServices(IServiceCollection services)
 	services.AddSingleton<IKeyboard, Keyboard>();
 }
 ```
-Then you can pass this method's delegate into the process of building you application host:
+Then you can pass this method's delegate into the process of building your application host:
 ```C#
 public IAppHostBuilder CreateMobileHostBuilder() =>
 	AppHost
