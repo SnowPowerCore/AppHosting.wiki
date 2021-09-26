@@ -30,3 +30,19 @@ LoadApplication(
     await appHost.StartAsync<App>().ConfigureAwait(false));
 ```
 > You pass a generic type of your application class into the `StartAsync` method. In this case it's `App.xaml.cs`'s type.
+
+### iOS
+Use `AppDelegate.cs` file of your iOS project (or any file that you decorate with `[Register("AppDelegate")]` attribute).
+> iOS doesn't allow you to start your `IAppHost` asynchronously.
+
+First, provide a method `CreateMobileHostBuilder` to create `IAppHostBuilder`. Example of such method is:
+```C#
+public IAppHostBuilder CreateMobileHostBuilder() =>
+	AppHost
+            .CreateDefaultAppBuilder<Startup>(default)
+            .ConfigureServices(ConfigureNativeServices)
+            .UseAppVisualProcessor()
+            .UseLegacyTabbedNavigation();
+```
+Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
+Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
