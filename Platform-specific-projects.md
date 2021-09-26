@@ -17,7 +17,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
-After managing `CreateDefaultAppBuilder` method, return back to `OnCreate` and modify it as follows:
+After managing `CreateDefaultAppBuilder` method, visit `OnCreate` method and modify it as following:
 1. Change the return type of `OnCreate` to `async void`. It is not going to be a common thing to use `async void` throughout this architecture, don't worry :)
 ```C#
 protected override async void OnCreate(Bundle savedInstanceState) { /*...*/ }
@@ -47,7 +47,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
-After managing `CreateDefaultAppBuilder` method, return back to `FinishedLaunching` and modify it as follows:
+After managing `CreateDefaultAppBuilder` method, visit `FinishedLaunching` method and modify it as following:
 1. Append this method (before `return` statement) with the following:
 ```C#
 var appHost = CreateMobileHostBuilder().Build();
