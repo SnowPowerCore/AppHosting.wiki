@@ -46,3 +46,11 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 ```
 Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
+
+After managing `CreateDefaultAppBuilder` method, return back to `FinishedLaunching` and modify it as follows:
+1. Append this method (before `return` statement) with the following:
+```C#
+var appHost = CreateMobileHostBuilder().Build();
+LoadApplication(appHost.Start<App>());
+```
+> You pass a generic type of your application class into the `Start` method. In this case it's `App.xaml.cs`'s type.
