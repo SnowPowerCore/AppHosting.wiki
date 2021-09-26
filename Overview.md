@@ -1,4 +1,3 @@
-# Basics
 ## Project description
 This project aims to help you build a better architecture by delivering additional communication between `Xamarin.Forms` and `ASP.NET Core`-derived host. Please, head to [.NET Generic Host documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host) for more info about what is "host". If you need a better understanding of context here, please, read the entire **Fundamentals** section of [ASP.NET Core documentation](https://docs.microsoft.com/en-us/aspnet/core/getting-started).
 
