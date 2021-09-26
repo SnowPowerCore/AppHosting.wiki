@@ -3,7 +3,7 @@ Platform-specific project is an entry point where initialization of `AppHosting`
 
 ### Android
 Use `MainActivity.cs` file of your Android project (or any file that you decorate with `[Activity]` attribute).
-> Android allows you to start your `IAppHost` asynchronously, which is demonstrated in the bottom example.
+> Android allows you to start your `IAppHost` asynchronously, which is demonstrated in the bottom example of this section.
 
 First, provide a method `CreateMobileHostBuilder` to create `IAppHostBuilder`. Example of such method is:
 ```C#
@@ -15,3 +15,17 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
             .UseLegacyTabbedNavigation();
 ```
 `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
+Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
+
+After managing `CreateDefaultAppBuilder` method, return back to `OnCreate` and modify it as follows:
+1. Change the return type of `OnCreate` to `async void`. It is not going to be a common thing to use `async void` throughout this architecture, don't worry :)
+```C#
+protected override async void OnCreate(Bundle savedInstanceState) { /*...*/ }
+```
+
+2. Append this method with the following:
+```C#
+var appHost = CreateMobileHostBuilder().Build();
+LoadApplication(
+    await appHost.StartAsync<App>().ConfigureAwait(false));
+``` 
