@@ -124,3 +124,12 @@ public void RegisterRoutes()
         Routing.RegisterRoute("otherPage", typeof(OtherPage));
 }
 ```
+
+### Host
+Refer to the [ASP.NET Core overview - Host](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/#host) part. `AppHosting's` behaves the same, with some additional processing involved (page & element building mechanisms, routes registering).
+
+### Configuration
+Navigate to [Configuration](Configuration) page for information.
+
+### Content root
+By default, `AppHosting` uses "Current directory" as a content root directory. Please, be aware that changing content root directory to anything else may lead to iOS version crashes.
