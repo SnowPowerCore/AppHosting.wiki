@@ -58,7 +58,7 @@ Read the "shell's" way on that, because It is mostly the same. If you are passin
 //AnyViewModel.cs
 public Task NavigateToDetailsPageAsync(Apple data)
 {
-    return _application.Infrastructure.Navigation.NavigateToPageAsync($"appleDetail" +
+    return _navigation.NavigateToPageAsync($"appleDetail" +
         $"?data={ Uri.EscapeDataString(JsonConvert.SerializeObject(data)) }");
 }
 
