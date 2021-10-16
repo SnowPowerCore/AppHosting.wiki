@@ -13,6 +13,7 @@ Be sure to read about both "shell" & tabbed navigations [here](https://docs.micr
 Visit your platform-specific projects for `CreateMobileHostBuilder` methods. Connect your chosen navigation scheme by appending the method using one of the options below:
 * `UseShellNavigation` for "shell" navigation
 * `UseLegacyTabbedNavigation` for classic tabbed navigation
+
 Example:
 ```C#
 public IAppHostBuilder CreateMobileHostBuilder() =>
