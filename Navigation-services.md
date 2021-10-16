@@ -70,7 +70,7 @@ public partial class EffectDetailPage
 
     public string SelectedApple
     {
-        set => _apple = JsonConvert.DeserializeObject<Effect>(Uri.UnescapeDataString(value));
+        set => _apple = JsonConvert.DeserializeObject<Apple>(Uri.UnescapeDataString(value));
     }
 
     //...
