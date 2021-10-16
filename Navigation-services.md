@@ -2,6 +2,7 @@
 This library lets you choose between different navigation schemes. Currently there are two navigations supported:
 * "Shell" navigation
 * Classic tabbed navigation
+
 More navigation schemes will be supported soon.
 
 ### Choosing navigation scheme
