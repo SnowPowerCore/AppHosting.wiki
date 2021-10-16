@@ -22,7 +22,7 @@ After managing `CreateDefaultAppBuilder` method, visit `OnCreate` method and mod
 ```C#
 protected override async void OnCreate(Bundle savedInstanceState)
 {
-    /*...*/
+    //...
 }
 ```
 
