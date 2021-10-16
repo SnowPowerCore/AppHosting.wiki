@@ -23,7 +23,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 ```
 
 ### Initializing with main page
-Both schemes provide a convinient `DetermineAndSetMainPage` method. Visit your App.xaml.cs class and add it in your `OnStart` method. Provide your main page type as a generic type to this method. Example below:
+Both schemes provide a convenient `DetermineAndSetMainPage` method. Visit your App.xaml.cs class and add it in your `OnStart` method. Provide your main page type as a generic type to this method. Example below:
 ```C#
 protected override void OnStart()
 {
