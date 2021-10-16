@@ -52,6 +52,31 @@ public void RegisterRoutes()
 It's fairly easy. Inject an `INavigationService` service to any place you want to perform navigation and call for `_navigation.NavigateToPageAsync("otherPage")`.
 > Just a reminder: "otherPage" route should be registered in your `Startup.cs` class `RegisterRoutes` method.
 
+### Navigating to a page and passing data
+Read the "shell's" way on that, because It is mostly the same. If you are passing a complex object, you should definitely serialize it and escape the generated string. Perform this reversed to get your object back on the page you're navigating to. Following example demonstrates, how you can pass object from a `ViewModel` to other page without any problems:
+```C#
+//AnyViewModel.cs
+public Task NavigateToDetailsPageAsync(Apple data)
+{
+    return _application.Infrastructure.Navigation.NavigateToPageAsync($"appleDetail" +
+        $"?data={ Uri.EscapeDataString(JsonConvert.SerializeObject(data)) }");
+}
+
+//AnyPage.xaml.cs
+[QueryProperty(nameof(SelectedApple), "data")]
+public partial class EffectDetailPage
+{
+    private Apple _apple;
+
+    public string SelectedApple
+    {
+        set => _apple = JsonConvert.DeserializeObject<Effect>(Uri.UnescapeDataString(value));
+    }
+
+    //...
+}
+```
+
 ### Navigating back programmatically
 Just call `_navigation.NavigateBackAsync()`.
 
