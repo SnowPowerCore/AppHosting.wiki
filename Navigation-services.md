@@ -83,3 +83,6 @@ Just call `_navigation.NavigateBackAsync()`.
 
 ### Navigating to the root
 Just call `_navigation.NavigateToRootAsync()`.
+
+### Switching main page
+You may want to perform that when you want the whole application scheme to be replaced. Typical example would be to have two different main pages for authenticated & unauthenticated state of the application. In order to replace the entire main page tree, you should call `_navigation.SwitchMainPageAsync<TPage>(instance)`.
