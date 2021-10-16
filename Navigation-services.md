@@ -37,3 +37,17 @@ protected override void OnStart()
 }
 ```
 > Note that this `AppTabbedPage` type should be registered in your `Startup.cs` file `ConfigureServices` method. You may register it as a singleton.
+
+### Registering routes
+In order for the navigation service to work further than just showing the main page, we need to define pages we have in application. Head to the `Startup.cs` file of your project and visit `RegisterRoutes` method. You can register new page by calling `Routing.RegisterRoute("otherPage", typeof(OtherPage))`. Check out the example below:
+```C#
+public void RegisterRoutes()
+{
+    Routing.RegisterRoute("welcomePage", typeof(WelcomePage));
+    Routing.RegisterRoute("otherPage", typeof(OtherPage));
+}
+```
+
+### Navigating to a page
+It's fairly easy. Inject an `INavigationService` service to any place you want to perform navigation and call for `_navigation.NavigateToPageAsync("otherPage")`.
+> Just a reminder: "otherPage" route should be registered in your `Startup.cs` class `RegisterRoutes` method.
