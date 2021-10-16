@@ -35,3 +35,4 @@ protected override void OnStart()
     //...
 }
 ```
+> Note that this `AppTabbedPage` type should be registered in your `Startup.cs` file `ConfigureServices` method. You may register it as a singleton.
