@@ -51,3 +51,6 @@ public void RegisterRoutes()
 ### Navigating to a page
 It's fairly easy. Inject an `INavigationService` service to any place you want to perform navigation and call for `_navigation.NavigateToPageAsync("otherPage")`.
 > Just a reminder: "otherPage" route should be registered in your `Startup.cs` class `RegisterRoutes` method.
+
+### Navigating back programmatically
+Just call `_navigation.NavigateBackAsync()`.
