@@ -64,7 +64,7 @@ public Task NavigateToDetailsPageAsync(Apple data)
 
 //AnyPage.xaml.cs
 [QueryProperty(nameof(SelectedApple), "data")]
-public partial class EffectDetailPage
+public partial class AnyPage
 {
     private Apple _apple;
 
