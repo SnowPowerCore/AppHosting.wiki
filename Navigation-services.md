@@ -54,3 +54,6 @@ It's fairly easy. Inject an `INavigationService` service to any place you want t
 
 ### Navigating back programmatically
 Just call `_navigation.NavigateBackAsync()`.
+
+### Navigating to the root
+Just call `_navigation.NavigateToRootAsync()`.
