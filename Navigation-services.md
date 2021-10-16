@@ -53,7 +53,7 @@ It's fairly easy. Inject an `INavigationService` service to any place you want t
 > Just a reminder: "otherPage" route should be registered in your `Startup.cs` class `RegisterRoutes` method.
 
 ### Navigating to a page and passing data
-Read the "shell's" way on that, because It is mostly the same. If you are passing a complex object, you should definitely serialize it and escape the generated string. Perform this reversed to get your object back on the page you're navigating to. Following example demonstrates, how you can pass object from a `ViewModel` to other page without any problems:
+Read the ["shell's" way on that](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/shell/navigation#pass-data), because It is mostly the same. If you are passing a complex object, you should definitely serialize it and escape the generated string. Perform this reversed to get your object back on the page you're navigating to. Following example demonstrates, how you can pass object from a `ViewModel` to other page without any problems:
 ```C#
 //AnyViewModel.cs
 public Task NavigateToDetailsPageAsync(Apple data)
