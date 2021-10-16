@@ -7,7 +7,7 @@ More navigation schemes will be supported soon.
 
 ### Choosing navigation scheme
 Be sure to read about both "shell" & tabbed navigations [here](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/shell/navigation) and [here](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/navigation/tabbed-page#navigate-within-a-tab).
-> Note that both navigation schemes consume what's called `Routing` class. This class provides ability to register & retrieve pages by their routes. This concept was introduced since the "Shell" feature and has been reused for the classic tabbed one too.
+> Note that both navigation schemes consume what's called `Routing` class. This class provides ability to register & retrieve pages by their routes. This concept was introduced since the "Shell" feature and has been reused for the classic tabbed one too. Read more about routes [here](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/shell/navigation#routes).
 
 ### Applying selected navigation
 Visit your platform-specific projects for `CreateMobileHostBuilder` methods. Connect your chosen navigation scheme by appending the method using one of the options below:
