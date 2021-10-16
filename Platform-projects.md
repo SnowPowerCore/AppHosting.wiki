@@ -20,7 +20,10 @@ Here, we also setup native services, by passing `Action<IServiceCollection>` del
 After managing `CreateDefaultAppBuilder` method, visit `OnCreate` method and modify it as following:
 1. Change the return type of `OnCreate` to `async void`. It is not going to be a common thing to use `async void` throughout this architecture, don't worry :)
 ```C#
-protected override async void OnCreate(Bundle savedInstanceState) { /*...*/ }
+protected override async void OnCreate(Bundle savedInstanceState)
+{
+    /*...*/
+}
 ```
 
 2. Append this method with the following:
@@ -30,6 +33,13 @@ LoadApplication(
     await appHost.StartAsync<App>().ConfigureAwait(false));
 ```
 > You pass a generic type of your application class into the `StartAsync` method. In this case it's `App.xaml.cs`'s type.
+
+#### Android's synchronous host start
+You are free to use the synchronous version `appHost.Start<App>()`. Although, it's `StartAsync` anyway that's being called under the hood when you consume the sync version:
+```C#
+public TApp Start<TApp>() =>
+    StartAsync<TApp>().GetAwaiter().GetResult();
+```
 
 ### iOS
 Use `AppDelegate.cs` file of your iOS project (or any file that you decorate with `[Register("AppDelegate")]` attribute).
