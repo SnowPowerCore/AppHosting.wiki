@@ -43,7 +43,7 @@ public TApp Start<TApp>() =>
 
 ### iOS
 Use `AppDelegate.cs` file of your iOS project (or any file that you decorate with `[Register("AppDelegate")]` attribute).
-> iOS doesn't allow you to start your `IAppHost` asynchronously.
+> You won't be able to start your `IAppHost` asynchronously on iOS.
 
 First, provide a method `CreateMobileHostBuilder` to create `IAppHostBuilder`. Example of such method is:
 ```C#
