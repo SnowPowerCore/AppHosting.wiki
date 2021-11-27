@@ -1,0 +1,14 @@
+This processing step involves setting up your element's binding context. It looks for any decoration attribute on the element and retrieves binding context from the container. Ensure your binding context type is registered in your `ConfigureServices` method.
+It is required that you decorate your component with `[BindingContext]` attribute. This attribute consumes a type of class as an information.
+
+Example:
+```C#
+[BindingContext(typeof(AnyViewModel))]
+//...
+public partial class AnyPage
+{
+    //...
+}
+```
+
+Read more about binding context [here](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/data-binding/basic-bindings#bindings-with-a-binding-context).
