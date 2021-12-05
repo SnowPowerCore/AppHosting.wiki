@@ -1,8 +1,10 @@
-You may be curious: what will i do if i have an element on my page that is derival of the `View` class and needs to have his own binding context from the service provider (container)? `ProcessElement` attribute would be your answer and a solution to this situation. It tags your page that a certain `View` needs its own processing. You can add all other attributes to the code-behind class of your `View` and get them processed too.
+You may be curious: what will i do if i have a component on my page that is derival of the `View` class and needs to be processed on his own? `ProcessElement` attribute would be your answer and a solution to this situation. It tags your page that a certain `View` needs its own processing. You can add all other attributes to the code-behind class of your `View` and get them processed too.
 
 > You would need an `x:Name` tag for your `View` derival in order to pass it into the attribute.
 
 > Because you're setting up a `View` derival page component, certain attributes, that can be applied to a `Page`, won't work here (for example: `PageAppearing` and `PageDisappearing`).
+
+> You may have infinite tree by the level of deepness with `[ProcessElement]`. For collections, a different solution is suggested.
 
 #### Usage:
 ```C#
@@ -15,6 +17,14 @@ You may be curious: what will i do if i have an element on my page that is deriv
 [ProcessElement(nameof(anyView))]
 //...
 public partial class AnyPage
+{
+    //...
+}
+
+//MyCustomView.xaml.cs
+[BindingContext(typeof(AnyOtherViewModel))]
+[BindingContext(nameof(otherView), typeof(ReallyAnyOtherViewModel))]
+public partial class MyCustomView
 {
     //...
 }
