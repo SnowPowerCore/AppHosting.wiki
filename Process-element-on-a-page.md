@@ -6,6 +6,8 @@ You may be curious: what will i do if i have a component on my page that is deri
 
 > You may have infinite tree by the level of deepness with `[ProcessElement]`. For the situations when you need to display a collection of data, a different approach is suggested.
 
+A `[BindingContext]` attribute's overload is suggested instead of this if you just want to set a binding context on your `View` derival.
+
 #### Usage:
 ```C#
 //AnyPage.xaml
@@ -22,8 +24,8 @@ public partial class AnyPage
 }
 
 //MyCustomView.xaml.cs
-[BindingContext(typeof(AnyOtherViewModel))]
-[BindingContext(nameof(otherView), typeof(ReallyAnyOtherViewModel))]
+[Command(...)]
+[ProcessElement(nameof(otherView))]
 //...
 public partial class MyCustomView
 {
