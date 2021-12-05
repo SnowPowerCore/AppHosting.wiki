@@ -1,0 +1,28 @@
+This processing step involves setting up page appearing & page disappearing behaviour. It looks for any decoration attribute on the page and retrieves particular delegate by name from the current binding context environment. Ensure your binding context type is already set & method you're referring to - exists.
+> Use the `nameof()` keyword: it helps with defining actual existing method names in a particular class. It also helps when you decide to rename method and automatically renames it within this reference too.
+
+> Page appearing & page disappearing attributes consume method with return type no other than `Task`.
+
+It is required that you decorate your component with `[PageAppearing]` or `[PageDisappearing]` attributes. This attribute consumes a method name.
+
+#### Usage of `PageAppearing`:
+```C#
+[PageAppearing(nameof(AnyViewModel.OnPageAppearingAsync))]
+//...
+public partial class AnyPage
+{
+    //...
+}
+```
+
+#### Usage of `PageDisappearing`:
+```C#
+[PageDisappearing(nameof(AnyViewModel.OnPageDisappearingAsync))]
+//...
+public partial class AnyPage
+{
+    //...
+}
+```
+
+Read more about page lifecycle methods [here](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/app-lifecycle#page-navigation-events).
