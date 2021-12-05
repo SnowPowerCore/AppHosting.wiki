@@ -1,5 +1,5 @@
 You may be curious: what will i do if i have a component on my page that is derival of the `View` class and needs to be processed on his own? `ProcessElement` attribute would be your answer and a solution to this situation. It tags your page that a certain `View` needs its own processing. You can add all other attributes to the code-behind class of your `View` and get them processed too.
-A `[BindingContext]` attribute's overload is suggested for the main class instead of this, if you just want to set a binding context on your `View` derival.
+A `BindingContext` attribute's overload is suggested for the main class instead of this, if you just want to set a binding context on your `View` derival.
 
 > You would need an `x:Name` tag for your `View` derival in order to pass it into the attribute.
 
