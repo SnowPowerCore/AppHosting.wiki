@@ -1,7 +1,7 @@
 This processing step involves setting up your element's binding context. It looks for any decoration attribute on the element and retrieves binding context from the container. Ensure your binding context type is registered in your `ConfigureServices` method.
 It is required that you decorate your component with `[BindingContext]` attribute. This attribute consumes a type of class as an information.
 
-Example:
+### Usage:
 ```C#
 [BindingContext(typeof(AnyViewModel))]
 //...
