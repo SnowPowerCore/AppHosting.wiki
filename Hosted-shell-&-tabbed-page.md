@@ -7,4 +7,4 @@ This is the derival of existing `Xamarin.Forms.Shell` component. This implementa
 
 > Processing action takes place for the HostedShell at the time when navigation event happens.
 
-> Processing results are cached and do not restart during the lifetime of the same page.
+> Processed pages are tracked, so they never have to be processed twice.
