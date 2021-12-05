@@ -15,7 +15,7 @@ public partial class AnyPage
     //...
 }
 
-//AnyViewModel
+//AnyViewModel.cs
 public class AnyViewModel
 {
     //...
@@ -36,7 +36,7 @@ public partial class AnyPage
     //...
 }
 
-//AnyViewModel
+//AnyViewModel.cs
 public class AnyViewModel
 {
     //...
