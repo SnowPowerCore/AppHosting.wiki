@@ -6,7 +6,7 @@ You may be curious: what will i do if i have a component on my page that is deri
 
 > You may have infinite tree by the level of deepness with `[ProcessElement]`. For the situations when you need to display a collection of data, a different approach is suggested.
 
-A `[BindingContext]` attribute's overload is suggested for the main class instead of this if you just want to set a binding context on your `View` derival.
+A `[BindingContext]` attribute's overload is suggested for the main class instead of this, if you just want to set a binding context on your `View` derival.
 
 #### Usage:
 ```C#
