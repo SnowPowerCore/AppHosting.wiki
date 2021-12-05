@@ -7,20 +7,42 @@ It is required that you decorate your component with `[PageAppearing]` or `[Page
 
 #### Usage of `PageAppearing`:
 ```C#
+//AnyPage.xaml.cs
 [PageAppearing(nameof(AnyViewModel.OnPageAppearingAsync))]
 //...
 public partial class AnyPage
 {
     //...
 }
+
+//AnyViewModel
+public class AnyViewModel
+{
+    //...
+    public Task OnPageAppearingAsync()
+    {
+    }
+    //...
+}
 ```
 
 #### Usage of `PageDisappearing`:
 ```C#
+//AnyPage.xaml.cs
 [PageDisappearing(nameof(AnyViewModel.OnPageDisappearingAsync))]
 //...
 public partial class AnyPage
 {
+    //...
+}
+
+//AnyViewModel
+public class AnyViewModel
+{
+    //...
+    public Task OnPageDisappearingAsync()
+    {
+    }
     //...
 }
 ```
