@@ -149,4 +149,4 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 Navigate to [Configuration](Configuration) page for information.
 
 ### Content root
-By default, `AppHosting` uses current application directory as a content root directory.
+By default, `AppHosting` uses current application directory as a content root directory. This is recommended behaviour, especially for iOS platform.
