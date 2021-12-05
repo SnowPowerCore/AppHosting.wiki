@@ -24,6 +24,7 @@ public partial class AnyPage
 //MyCustomView.xaml.cs
 [BindingContext(typeof(AnyOtherViewModel))]
 [BindingContext(nameof(otherView), typeof(ReallyAnyOtherViewModel))]
+//...
 public partial class MyCustomView
 {
     //...
