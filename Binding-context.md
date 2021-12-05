@@ -1,9 +1,19 @@
 This processing step involves setting up your element's binding context. It looks for any decoration attribute on the element and retrieves binding context from the container. Ensure your binding context type is registered in your `ConfigureServices` method.
 It is required that you decorate your component with `[BindingContext]` attribute. This attribute consumes a type of class as an information.
 
-#### Usage:
+#### Usage of `BindingContext` to the own class:
 ```C#
 [BindingContext(typeof(AnyViewModel))]
+//...
+public partial class AnyPage
+{
+    //...
+}
+```
+
+#### Usage of `BindingContext` when applying to any component on the page:
+```C#
+[BindingContext(nameof(anyView), typeof(AnyViewModel))]
 //...
 public partial class AnyPage
 {
