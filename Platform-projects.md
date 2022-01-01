@@ -3,7 +3,7 @@ Platform-specific project is an entry point where initialization of `AppHosting`
 
 ### Android
 Use `MainActivity.cs` file of your Android project (or any file that you decorate with `[Activity]` attribute).
-> Android allows you to start your `IAppHost` asynchronously, which is demonstrated in the bottom example of this section.
+> It is allowed to start your `IAppHost` asynchronously on Android, which is demonstrated in the bottom example of this section.
 
 First, provide a method `CreateMobileHostBuilder` to create `IAppHostBuilder`. Example of such method is:
 ```C#
