@@ -70,11 +70,10 @@ Sample code:
 ```C#
 public void ConfigureServices(IServiceCollection services)
 {
-	services
-            .AddVisualProcessingCore();
-            .AddInfrastructure()
-            .AddCustomer()
-            .AddPayment();
+	services.AddVisualProcessingCore();
+        services.AddFirstBusinessLogic()
+            .AddSecondBusinessLogic()
+            .AddThirdBusinessLogic();
 }
 ```
 
