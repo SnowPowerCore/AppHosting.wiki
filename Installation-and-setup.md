@@ -3,6 +3,6 @@ Visit the Nuget Package Manager in your IDE. Search for the following packages:
 * [AppHosting.Hosting](https://www.nuget.org/packages/AppHosting.Hosting/)
 * [AppHosting.Xamarin.Forms.Abstractions](https://www.nuget.org/packages/AppHosting.Xamarin.Forms.Abstractions/)
 * [AppHosting.Xamarin.Forms](https://www.nuget.org/packages/AppHosting.Xamarin.Forms/)
-> Read more about their structure [here](#Project-structure)
+> Read more about their structure [here](Project-structure)
 
 You only need those packages under your shared .NET Standard project.
