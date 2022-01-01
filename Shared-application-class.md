@@ -2,7 +2,7 @@
 Shared application class `App.xaml/App.xaml.cs` is available from your .NET Standard project. This page shows new possibilities when using this library.
 
 ### Dependency injection
-Because the entry point of shared application is processing through the host, you're able to inject any necessary dependency into your shared app class. Check it out:
+Because the entry point of shared application is processing through the host, you're able to inject any necessary dependency into your shared app class. Check this out:
 ```C#
 public partial class App : Application
 {
