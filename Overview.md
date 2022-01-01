@@ -71,9 +71,9 @@ Sample code:
 public void ConfigureServices(IServiceCollection services)
 {
 	services.AddVisualProcessingCore();
-        services.AddFirstBusinessLogic()
-            .AddSecondBusinessLogic()
-            .AddThirdBusinessLogic();
+        services.AddFirstServices()
+            .AddSecondServices()
+            .AddThirdServices();
 }
 ```
 
