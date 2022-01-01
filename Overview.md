@@ -76,6 +76,7 @@ public void ConfigureServices(IServiceCollection services)
             .AddThirdServices();
 }
 ```
+> Note, that `AddFirstServices` and other methods were formed as extension methods for `IServiceCollection` type.
 
 ### Page building
 `AppHosting` includes built-in mechanism providing fluent way to build your in-app pages. `AppHosting.Xamarin.Forms` gives you some pre-configured middleware extensions which you can consume.
