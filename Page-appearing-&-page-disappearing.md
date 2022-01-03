@@ -19,7 +19,7 @@ elementProcessing.AssignPageDisappearing();
 ### Page appearing & page disappearing attributes
 It is required that you decorate your page with `[PageAppearing]` and/or `[PageDisappearing]` attributes. These attributes consume method name.
 
-#### Usage of `PageAppearing`:
+#### Usage of `PageAppearing`
 ```C#
 //AnyPage.xaml.cs
 [PageAppearing(nameof(AnyViewModel.OnPageAppearingAsync))]
@@ -40,7 +40,7 @@ public class AnyViewModel
 }
 ```
 
-#### Usage of `PageDisappearing`:
+#### Usage of `PageDisappearing`
 ```C#
 //AnyPage.xaml.cs
 [PageDisappearing(nameof(AnyViewModel.OnPageDisappearingAsync))]
