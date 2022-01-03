@@ -7,4 +7,4 @@ Visit the Nuget Package Manager in your IDE. Search and add the following packag
 
 You only need those packages under your shared .NET Standard project.
 
-Visit the [platform projects page](Platform-projects) to start working with this library.
+Head to the [platform projects page](Platform-projects) to start working with this library.
