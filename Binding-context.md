@@ -9,7 +9,7 @@ elementProcessing.AssignBindingContext();
 ```
 > Note that it is recommended to put this middleware as the first to be processed, because any other middleware may depend on a binding context.
 
-To execute any page component's binding context assignment you specified, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
+To execute any page component's binding context assignment, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
 ```C#
 elementProcessing.AssignChildrenBindingContext();
 //...
