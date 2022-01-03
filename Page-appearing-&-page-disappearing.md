@@ -1,4 +1,4 @@
-### Binding context middleware
+### Page appearing & page disappearing middleware
 This middleware involves setting up page appearing & page disappearing behaviour. It looks for any decoration attribute on the page and retrieves particular delegate by name from the current binding context environment. Ensure your binding context type is already set & method you're referring to - exists.
 > Use the `nameof()` keyword: it helps with defining actual existing method names in a particular class. It also helps when you decide to rename method and automatically renames it within this reference too.
 
@@ -6,6 +6,7 @@ This middleware involves setting up page appearing & page disappearing behaviour
 
 It is required that you decorate your component with `[PageAppearing]` and/or `[PageDisappearing]` attributes. This attribute consumes method name.
 
+### Page appearing & page disappearing attributes
 #### Usage of `PageAppearing`:
 ```C#
 //AnyPage.xaml.cs
