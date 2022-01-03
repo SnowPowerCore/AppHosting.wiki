@@ -4,12 +4,14 @@ This middleware involves setting up page appearing & page disappearing behaviour
 #### Usage
 To fuel the page appearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
 ```C#
+//...
 elementProcessing.AssignPageAppearing();
 //...
 ```
 
 To fuel the page disappearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
 ```C#
+//...
 elementProcessing.AssignPageDisappearing();
 //...
 ```
