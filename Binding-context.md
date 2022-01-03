@@ -1,12 +1,19 @@
 ### Binding context middleware
 This middleware involves setting up your element's binding context. It looks for any decoration attribute on the element and retrieves binding context from the container. Ensure your binding context type is registered in your `ConfigureServices` method.
 
-Consume it by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
+#### Usage
+To set the binding context of pages, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
 ```C#
 elementProcessing.AssignBindingContext();
 //...
 ```
 > Note that it is recommended to put this middleware as the first to be processed, because any other middleware may depend on a binding context.
+
+To execute any page component's binding context assignment you specified, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
+```C#
+elementProcessing.AssignChildrenBindingContext();
+//...
+```
 
 ### Binding context attribute
 It is required that you decorate your component with `[BindingContext]` attribute. This attribute consumes a type of class as an information.
