@@ -26,7 +26,7 @@ This library simplifies and provides new way to setup a communication between UI
 > `onException` should have return type set to `void`. Catch any necessary exception which you may encounter during the asynchronous code execution right in the delegate you provide here.
 
 #### Behaviour
-Processing step instantiates modified version of [AsyncCommand](https://github.com/brminnick/AsyncAwaitBestPractices/blob/main/Src/AsyncAwaitBestPractices.MVVM/AsyncCommand/AsyncCommand.shared.cs) from [@brminnick](https://github.com/brminnick) - [AsyncRelayCommand](https://github.com/SnowPowerCore/AppHosting/blob/main/AppHosting.Xamarin.Forms/Utils/Commands/AsyncRelayCommand.cs). This command implementation is specifically designed to prevent multiple clicks when it's already executing and when you're attempting to tap as fast as possible to achieve double method execution. Currently you don't have a way to disable this, but for most of the developers it would be more of a benefit, rather than a problem.
+Processing step instantiates modified version of [AsyncCommand](https://github.com/brminnick/AsyncAwaitBestPractices/blob/main/Src/AsyncAwaitBestPractices.MVVM/AsyncCommand/AsyncCommand.shared.cs) from [@brminnick](https://github.com/brminnick) - [AsyncRelayCommand](https://github.com/SnowPowerCore/AppHosting/blob/main/AppHosting.Xamarin.Forms/Utils/Commands/AsyncRelayCommand.cs). This command implementation is specifically designed to prevent multiple clicks when it's already executing and when you're attempting to tap as fast as possible to achieve double method execution.
 
 ### `Command`
 #### Parameters
