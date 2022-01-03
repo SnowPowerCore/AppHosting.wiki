@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 This library introduces new concept of setting up your pages using attributes in code behind `*.xaml.cs` file.
 
 ### Setting up
