@@ -1,4 +1,36 @@
-This library simplifies and provides new way to setup a communication between UI and ViewModel commanding interface. New attributes `Command` & `AsyncCommand` should be consumed on a particular page. Main goal of those attributes is to minimize the amount of code you would need to write both inside ViewModel & page's markup. Also, your ViewModel no longer needs to have those UI related structures like `ICommand` properties.
+### Asynchronous and classic commands middleware
+This library simplifies and provides new way to setup a communication between UI and ViewModel commanding interface. It looks for any decoration attributes on the element and assigns specified variants of the command based on the information provided in them.
+
+#### Usage
+To let the assignments work, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method.
+For the asynchronous attached commands processing it would look like that:
+```C#
+//...
+elementProcessing.AssignAttachedAsyncCommands();
+//...
+```
+
+For the asynchronous relay commands processing it would look like that:
+```C#
+//...
+elementProcessing.AssignAsyncCommands();
+//...
+```
+
+For the synchronous attached commands processing it would look like that:
+```C#
+//...
+elementProcessing.AssignAttachedCommands();
+//...
+```
+
+For the synchronous relay commands processing it would look like that:
+```C#
+//...
+elementProcessing.AssignCommands();
+//...
+```
+New attributes `Command` & `AsyncCommand` should be consumed on a particular page. Main goal of those attributes is to minimize the amount of code you would need to write both inside ViewModel & page's markup. Also, your ViewModel no longer needs to have those UI related structures like `ICommand` properties.
 
 ### `AsyncCommand`
 #### Parameters
