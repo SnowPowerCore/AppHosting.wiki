@@ -3,6 +3,7 @@ This library simplifies and provides new way to setup a communication between UI
 
 #### Usage
 To let the assignments work, consume middleware by specifying the following extension method in your `Startup` class' `ConfigureElement` method.
+
 For the asynchronous attached commands processing it would look like that:
 ```C#
 //...
