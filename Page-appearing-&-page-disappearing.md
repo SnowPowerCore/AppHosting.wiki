@@ -3,7 +3,7 @@ This processing step involves setting up page appearing & page disappearing beha
 
 > Page appearing & page disappearing attributes consume method with return type no other than `Task`.
 
-It is required that you decorate your component with `[PageAppearing]` or `[PageDisappearing]` attributes. This attribute consumes a method name.
+It is required that you decorate your component with `[PageAppearing]` and/or `[PageDisappearing]` attributes. This attribute consumes a method name.
 
 #### Usage of `PageAppearing`:
 ```C#
