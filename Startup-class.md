@@ -91,6 +91,8 @@ public void ConfigurePage(IPageBuilder pageProcessing)
 Basically, what happens with the code above is you're telling to process each page for page appearing attribute (if any), then page disappearing attributes (if any), then locate and setup any element, for which a particular `ProcessElement` attribute was added.
 > Note that the order of calling this processing matters!
 
+Read more [here](Application-visual-processing).
+
 ### Element building
 This library also helps you determine how you want to setup elements on your page. Again, you can get some pre-configured middleware extensions from `AppHosting.Xamarin.Forms` library.
 
@@ -111,6 +113,8 @@ public void ConfigureElement(IElementBuilder elementProcessing)
 ```
 Basically, what happens with the code above is you're telling to setup each element with binding context, then try to assign binding contexts to any elements that may have been specified, then connect commands for a particular element you've defined.
 > Note that the order of calling this processing matters! Also note, that a page is considered as an element too and element processing will occur before page processing.
+
+Read more [here](Application-visual-processing).
 
 ### Routes registration
 Just a convenient way for pages registration.
