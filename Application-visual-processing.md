@@ -27,7 +27,7 @@ which adds core middlewares to the list of known services for the dependency con
 ### Shaping page & element pipelines
 You may have already seen two new methods `void ConfigurePage(IPageBuilder pageProcessing)` and `void ConfigureElement(IElementBuilder elementProcessing)`. You should use `ConfigurePage` to setup any page in your application and `ConfigureElement` to setup any element under any page.
 You should be consuming **fluent builder** pattern to fully customize your order and invocation list.
-> Please, keep in mind that order of items matters.
+> Please, keep in mind that the order of items matters.
 
 For example:
 ```C#
