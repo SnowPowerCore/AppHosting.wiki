@@ -3,7 +3,6 @@ This middleware involves setting up your element's binding context. It looks for
 
 Consume it by specifying the following extension method in your `Startup` class' `ConfigureElement` method:
 ```C#
-//...
 elementProcessing.AssignBindingContext();
 //...
 ```
