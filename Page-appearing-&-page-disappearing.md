@@ -17,7 +17,7 @@ elementProcessing.AssignPageDisappearing();
 ```
 
 ### Page appearing & page disappearing attributes
-It is required that you decorate your component with `[PageAppearing]` and/or `[PageDisappearing]` attributes. These attributes consume method name.
+It is required that you decorate your page with `[PageAppearing]` and/or `[PageDisappearing]` attributes. These attributes consume method name.
 
 #### Usage of `PageAppearing`:
 ```C#
