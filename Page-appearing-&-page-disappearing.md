@@ -4,6 +4,19 @@ This middleware involves setting up page appearing & page disappearing behaviour
 
 > Page appearing & page disappearing attributes consume method with return type no other than `Task`.
 
+#### Usage
+To fuel the page appearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
+```C#
+elementProcessing.AssignPageAppearing();
+//...
+```
+
+To fuel the page disappearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
+```C#
+elementProcessing.AssignPageDisappearing();
+//...
+```
+
 ### Page appearing & page disappearing attributes
 It is required that you decorate your component with `[PageAppearing]` and/or `[PageDisappearing]` attributes. This attribute consumes method name.
 
