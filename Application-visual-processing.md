@@ -1,6 +1,8 @@
 ## Introduction
+This library introduces new concept of setting up your pages using attributes in code behind `*.xaml.cs` file.
+
 ### Setting up
-This library introduces new concept of setting up your pages using attributes in code behind `*.xaml.cs` file. You would have to enable this feature in your platform-specific project file. Examples below:
+You would have to enable this feature in your platform-specific project file:
 
 ```C#
 //MainActivity.cs for Android
