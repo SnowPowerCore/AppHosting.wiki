@@ -112,7 +112,9 @@ public void ConfigureElement(IElementBuilder elementProcessing)
 }
 ```
 Basically, what happens with the code above is you're telling to setup each element with binding context, then try to assign binding contexts to any elements that may have been specified, then connect commands for a particular element you've defined.
-> Note that the order of calling this processing matters! Also note, that a page is considered as an element too and element processing will occur before page processing.
+> Note that the order of calling this processing matters!
+
+> Also note, that a page is considered as an element too and element processing will occur before page processing.
 
 Read more [here](Application-visual-processing).
 
