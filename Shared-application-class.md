@@ -38,3 +38,15 @@ protected override void OnSleep()
     base.OnSleep();
 }
 ```
+
+### Initialization
+It is recommended, that you extract the `InitializeComponent` method call into `OnStart` from the constructor. You should, of course, put it before any navigation execution.
+```C#
+protected override void OnStart()
+{
+    InitializeComponent();
+    //...
+}
+```
+
+This is useful, especially when you have a huge `App.xaml` file (if it is the case, consider also splitting it into several smaller `.xaml` files and merging them using `<ResourceDictionary.MergedDictionaries>` tag).
