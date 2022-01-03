@@ -1,4 +1,4 @@
-This library simplifies and provides new way to setup a communication between UI and ViewModel commanding interface. New attributes `Command` & `AsyncCommand` should be consumed on a particular page. Main goal of those attributes is to minimize the amount of code. Also, your ViewModel no longer needs to have those UI related structures like `ICommand` properties.
+This library simplifies and provides new way to setup a communication between UI and ViewModel commanding interface. New attributes `Command` & `AsyncCommand` should be consumed on a particular page. Main goal of those attributes is to minimize the amount of code you would need to write both inside ViewModel & page's markup. Also, your ViewModel no longer needs to have those UI related structures like `ICommand` properties.
 
 ### `AsyncCommand`
 #### Parameters
