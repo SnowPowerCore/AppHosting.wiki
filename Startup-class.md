@@ -113,7 +113,7 @@ Basically, what happens with the code above is you're telling to setup each elem
 > Note that the order of calling this processing matters! Also note, that a page is considered as an element too and element processing will occur before page processing.
 
 ### Routes registration
-Just a convinient way for pages registration.
+Just a convenient way for pages registration.
 
 Example:
 ```C#
