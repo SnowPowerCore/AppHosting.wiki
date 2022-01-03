@@ -40,7 +40,7 @@ protected override void OnSleep()
 ```
 
 ### Initialization
-It is recommended, that you extract the `InitializeComponent` method call into `OnStart` from the constructor, if possible. You should, of course, put it before any navigation method execution.
+It is recommended, that you extract the `InitializeComponent` method call from the constructor into the `OnStart` method, if possible. You should, of course, put it before any navigation method execution.
 ```C#
 protected override void OnStart()
 {
