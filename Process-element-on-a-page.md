@@ -5,7 +5,7 @@ A `BindingContext` attribute's overload is suggested for the main class instead 
 
 > Because you're setting up a `View` derival page component, certain attributes, that can be applied to a `Page`, won't work here (for example: `PageAppearing` and `PageDisappearing`).
 
-> You may have infinite tree by the level of deepness with `[ProcessElement]`. For the situations when you need to display a collection of data, a different approach is suggested.
+> For the situations when you need to display a collection of data, a different approach is suggested.
 
 #### Usage:
 ```C#
