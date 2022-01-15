@@ -5,10 +5,10 @@ However, you don't have direct access to each item's context in the collection (
 
 ### `HostedDataTemplate`
 This is the derival of existing `Xamarin.Forms.DataTemplate` component. Currently it adds new following functionality:
-* Ability to populate each item with attached asynchronous commands, if any assigned (task should be provided from the parent binding context)
-* Ability to populate each item with asynchronous commands, if any assigned (task should be provided from the parent binding context)
-* Ability to populate each item with attached commands, if any assigned (method delegate should be provided from the parent binding context)
-* Ability to populate each item with classic commands, if any assigned (method delegate should be provided from the parent binding context)
+* Ability to populate each item with **attached asynchronous commands**, if any assigned (task should be provided from the parent binding context)
+* Ability to populate each item with **asynchronous commands**, if any assigned (task should be provided from the parent binding context)
+* Ability to populate each item with **attached commands**, if any assigned (method delegate should be provided from the parent binding context)
+* Ability to populate each item with **classic commands**, if any assigned (method delegate should be provided from the parent binding context)
 
 A dedicated item's class is required. You should put desired attributes inside of it and consume as following:
 ```XAML
