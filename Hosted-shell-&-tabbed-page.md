@@ -11,7 +11,7 @@ This is the derival of existing `Xamarin.Forms.Shell` component. This implementa
 > Processed pages are tracked, so they never have to be processed twice.
 
 #### Usage
-Make sure you added `UseVisualProcessor` and `UseShellNavigation` in your `CreateMobileHostBuilder` on both platform projects:
+Make sure you've added `UseVisualProcessor` and `UseShellNavigation` in your `CreateMobileHostBuilder` on both platform projects:
 ```C#
 public IAppHostBuilder CreateMobileHostBuilder() =>
     AppHost
