@@ -40,6 +40,13 @@ public partial class YourShell : HostedShell
 ```
 Now you can setup your Shell!
 
+Don't forget to register this class under `ConfigureServices` method in `Startup.cs`:
+```C#
+//...
+services.AddSingleton<YourShell>();
+//...
+```
+
 #### Caching processed pages
 You typically want to populate your Shell items with `Xamarin.Forms.DataTemplate`s instead of actual page instances, because this way you'd get those pages created and processed on-demand. There's one additional step you need to perform in order to make this behaviour work with this library's capabilities.
 You need to use `MemorizedDataTemplate` instead of the classic `Xamarin.Forms.DataTemplate` to let the processing behaviour take place no more than once.
