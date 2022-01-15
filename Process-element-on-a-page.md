@@ -7,7 +7,7 @@ A `BindingContext` attribute's overload is suggested for the main class instead 
 
 > For the situations when you need to display a collection of data, a different approach is suggested.
 
-#### Usage:
+#### Usage
 ```C#
 //AnyPage.xaml
 <ContentPage ...>
