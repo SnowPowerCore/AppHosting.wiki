@@ -23,6 +23,13 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
         .UseShellNavigation();
 ```
 
+### Injecting selected navigation service
+Based on your decision, `INavigationService` interface will be linked with a different implementation:
+* `ShellNavigationService` implementation if you choose to use "Shell" navigation
+* `LegacyTabbedNavigationService` implementation if you choose the classic tabbed navigation
+
+Consume `INavigationService` wherever you want to perform navigation.
+
 ### Initializing with main page
 Both schemes provide a convenient `DetermineAndSetMainPage` method. Visit your App.xaml.cs class and add it in your `OnStart` method. Provide your main page type as a generic type to this method. Example below:
 ```C#
