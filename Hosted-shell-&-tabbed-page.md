@@ -1,4 +1,4 @@
-According to the navigation provider you choose, there are two Xamarin.Forms controls to get familiar with.
+According to the [navigation provider](Navigation-services) you choose, there are two Xamarin.Forms controls to get familiar with.
 - If you choose shell navigation provider, you have `HostedShell` control, which calls for each respective page processing;
 - If you choose tabbed page navigation provider, you have `HostedTabbedPage` control, which calls for each respective page processing;
 
