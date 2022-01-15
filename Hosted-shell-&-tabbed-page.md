@@ -39,3 +39,21 @@ public partial class YourShell : HostedShell
 }
 ```
 Now you can setup your Shell!
+
+#### Caching processed pages
+You typically want to populate your Shell items with `Xamarin.Forms.DataTemplate`s instead of actual page instances, because this way you'd get those pages created and processed on-demand. There's one additional step you need to perform in order to make this behaviour work with this library's capabilities.
+You need to use `MemorizedDataTemplate` instead of the classic `Xamarin.Forms.DataTemplate` to let the processing behaviour take place no more than once.
+
+Consume this custom template as following:
+```XAML
+<ShellContent x:Name="otherPage" Route="otherPage">
+    <ShellContent.ContentTemplate>
+        <utils:MemorizedDataTemplate>
+            <x:Arguments>
+                <wrappers:TypeWrapper Type="{x:Type pages:OtherPage}"/>
+            </x:Arguments>
+        </utils:MemorizedDataTemplate>
+    </ShellContent.ContentTemplate>
+</ShellContent>
+```
+Both `MemorizedDataTemplate` and `TypeWrapper` types are available from the `AppHosting.Xamarin.Forms` library.
