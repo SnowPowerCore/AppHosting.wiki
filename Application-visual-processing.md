@@ -40,5 +40,5 @@ public void ConfigurePage(IPageBuilder pageProcessing)
     pageProcessing.ProcessPageElements();
 }
 ```
-will look into every page, that was decorated by specific attributes and navigated using any built-in navigation provider.
+will look into every page, that was decorated by specific attributes and navigated using any built-in [navigation provider](Navigation-services).
 > `ConfigureElement` will be invoked earlier than the `ConfigurePage` one. We treat the page as an element in this case. This is also why `AssignBindingContext` method is used inside of the `ConfigureElement` method, but not in the `ConfigurePage`.
