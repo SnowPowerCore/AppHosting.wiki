@@ -14,7 +14,7 @@ A dedicated item's class is required. You should put desired attributes inside o
 ```XAML
 <ContentPage x:Class="Your.Namespace.MyPage" x:Name="myPage" ...>
     <CollectionView ...>
-    <!--...-->
+        <!--...-->
         <CollectionView.ItemTemplate>
             <dataTemplates:HostedDataTemplate>
                 <x:Arguments>
@@ -23,7 +23,7 @@ A dedicated item's class is required. You should put desired attributes inside o
                 </x:Arguments>
             </dataTemplates:HostedDataTemplate>
         </CollectionView.ItemTemplate>
-    <!--...-->
+        <!--...-->
     <CollectionView>
 </ContentPage>
 ```
