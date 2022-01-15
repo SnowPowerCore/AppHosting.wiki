@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 The `Startup` class is where:
 
 * Services required by the app are configured.
