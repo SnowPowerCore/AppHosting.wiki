@@ -24,7 +24,6 @@ public partial class AnyPage
 
 //MyCustomView.xaml.cs
 [Command(...)]
-[ProcessElement(nameof(otherView))]
 //...
 public partial class MyCustomView
 {
