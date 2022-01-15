@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 Shared application class `App.xaml/App.xaml.cs` is available from your .NET Standard project. This page shows new possibilities when using this library.
 
 ### Dependency injection
