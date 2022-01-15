@@ -12,6 +12,7 @@ This is the derival of existing `Xamarin.Forms.DataTemplate` component. Currentl
 
 A dedicated item's class is required. You should put desired attributes inside of it and consume as following:
 ```XAML
+<!--AnyPage.xaml-->
 <ContentPage x:Class="Your.Namespace.MyPage" x:Name="myPage" ...>
     <CollectionView ...>
         <!--...-->
