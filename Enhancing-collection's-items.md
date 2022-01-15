@@ -1,7 +1,7 @@
 ## Introduction
 You will definitely have interactable array of items. A typical example would be list with navigable items, in which, clicking on a particular item leads to the details page with this specific item's information.
 
-However, you don't have direct access to each item's context in the collection (items are created and handled by the collection control itself), thus you cannot apply desired attributes on it. Moreover, sometimes you need to provide your parent's binding context down to each item. This library provides solution to this situation on a `DataTemplate` level. A new `HostedDataTemplate` option helps you to populate each item on a convenient way.
+However, you don't have direct access to each item's context in the collection (items are created and handled by the collection control itself), thus you cannot apply desired attributes on it. Moreover, sometimes you need to pass your parent's binding context down to each item. This library provides solution to this situation on a `DataTemplate` level. A new `HostedDataTemplate` option helps you to populate each item on a convenient way.
 
 ### `HostedDataTemplate`
 This is the derival of existing `Xamarin.Forms.DataTemplate` component. Currently it adds new following functionality:
