@@ -28,3 +28,23 @@ A dedicated item's class is required. You should put desired attributes inside o
     <CollectionView>
 </ContentPage>
 ```
+```C#
+// SpecificCollectionItem.xaml.cs
+[AttachedAsyncCommand(
+    commandTaskName: nameof(AnyViewModel.AnythingAsync))]
+public partial class SpecificCollectionItem : ContentView //May also derive from Grid, StackLayout, etc.
+{
+    public SpecificCollectionItem() =>
+        InitializeComponent();
+}
+```
+```XAML
+<!--SpecificCollectionItem.xaml-->
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Your.Namespace.SpecificCollectionItem"
+             x:Name="specificCollectionItem">
+    <!--Body-->
+</ContentView>
+```
