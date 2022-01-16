@@ -28,6 +28,8 @@ A dedicated item's class is required. You should put desired attributes inside o
     <CollectionView>
 </ContentPage>
 ```
+
+You should provide your item's type as `Type` property and your current page link as `Parent` property for `TypeWrapper` instance.
 ```C#
 // SpecificCollectionItem.xaml.cs
 [AttachedAsyncCommand(
