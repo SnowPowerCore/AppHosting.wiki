@@ -2,7 +2,7 @@
 This library introduces new concept of setting up your pages using attributes in code behind `*.xaml.cs` file.
 
 ### Setting up
-You would have to enable this feature in your platform-specific project file:
+You have to enable this feature in your platform-specific project file:
 
 ```C#
 //MainActivity.cs for Android
