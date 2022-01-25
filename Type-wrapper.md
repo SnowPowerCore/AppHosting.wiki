@@ -1,5 +1,5 @@
 ## Introduction
-`TypeWrapper` is just a convinient way to provide class type into `<x:Arguments>`. Good example is the `MemorizedDataTemplate` ([link](Hosted-shell-&-tabbed-page#caching-processed-pages)).
+`TypeWrapper` is just a convenient way to provide class type into `<x:Arguments>`. Good example is the `MemorizedDataTemplate` ([link](Hosted-shell-&-tabbed-page#caching-processed-pages)).
 
 #### Usage
 ```XAML
