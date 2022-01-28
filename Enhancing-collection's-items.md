@@ -1,7 +1,7 @@
 ## Introduction
 You will definitely have interactable array of items. A typical example would be list with navigable items, in which, clicking on a particular item leads to the details page with this specific item's information.
 
-However, you don't have direct access to each item's context in the collection (items are created and handled by the collection control itself), thus you cannot apply desired attributes on it. Moreover, sometimes you need to pass your parent's binding context down to each item. This library provides solution to this situation on a `DataTemplate` level. A new `HostedDataTemplate` option helps you to populate each item on a convenient manner.
+However, you don't have direct access to each item's context in the collection (items are created and handled by the collection control itself with the help of a `DataTemplate`), thus you cannot apply desired attributes on it. Moreover, sometimes you need to pass your parent's binding context down to each item. This library provides solution to this situation on a `DataTemplate` level. A new `HostedDataTemplate` option helps you to populate each item on a convenient manner.
 
 ### `HostedDataTemplate`
 This is the derival of existing `Xamarin.Forms.DataTemplate` component. Currently it adds new following functionality:
@@ -29,7 +29,7 @@ A dedicated item's class is required. You should put desired attributes inside o
 </ContentPage>
 ```
 
-You should provide your item's type as `Type` property and your current page link as `Parent` property for `TypeWrapper` instance.
+You should provide your item's type as `Type` property and your current page link as `Parent` property for [TypeWrapper](Type-wrapper) instance.
 ```C#
 // SpecificCollectionItem.xaml.cs
 [AttachedAsyncCommand(
