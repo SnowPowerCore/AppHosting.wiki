@@ -17,5 +17,5 @@ Now to the things you may consider as bad:
 **Reflection** - it is being used in this library along with the `Host` and `HostBuilder` system in the `ASP.NET Core`. There are some techniques applied for direct & indirect minimization of the impact of a reflection usage:
 * [Startup](Startup-class) class derives from the `IAppStartup` interface (no extra process of determining and building each method in this class is involved, in comparison with `ASP.NET Core`, where you may leave your `Startup.cs` without any interface inherit);
 * Asynchronous start for the Android platform;
-* Ability to extract your main page assignation from the constructor to the `OnStart` method of your [Application](Shared-application-class);
+* Ability to extract your main page assign from the constructor to the `OnStart` method of your [Application](Shared-application-class);
 * Page and view component processing takes place only once;
