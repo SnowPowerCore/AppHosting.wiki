@@ -22,3 +22,14 @@ Follow the structured navigation pipeline below:
    - [Configuration](Configuration)
 
       ↓↓↓
+3. Features
+   - [Hosted shell & tabbed page](Hosted-shell-&-tabbed-page)
+   - [Binding context](Binding-context)
+   - [Page appearing & page disappearing](Page-appearing-&-page-disappearing)
+   - [Asynchronous & classic commands](Asynchronous-and-classic-commands)
+   - [Process element on a page](Process-element-on-a-page)
+   - [Enhancing collection's items](Enhancing-collection's-items)
+
+      ↓↓↓
+4. Additional
+   - [Type wrapper](Type-wrapper)
