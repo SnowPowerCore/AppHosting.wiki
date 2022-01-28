@@ -4,14 +4,14 @@ According to the [navigation provider](Navigation-services) you choose, there ar
 - If you choose tabbed page navigation provider, you have `HostedTabbedPage` control, which calls for each respective page processing;
 
 ### `HostedShell`
-This is the derival of existing `Xamarin.Forms.Shell` component. This implementation lacks of a public parameterless contructor in a purpose. Instead, an instance of `IAppVisualProcessor` should be provided to power the processing action. It is recommended that you derive from the `HostedShell` and register your own definition in your `Startup.cs` class.
+This is the derival of existing `Xamarin.Forms.Shell` component. This implementation lacks of a public parameterless contructor in a purpose. Instead, an instance of [IAppVisualProcessor](Application-visual-processing) should be provided to power the processing action. It is recommended that you derive from the `HostedShell` and register your own definition in your [Startup](Startup-class) class.
 
-> Processing action takes place for the HostedShell at the time when navigation event happens.
+> Processing action takes place for the `HostedShell` at the time when navigation event happens.
 
 > Processed pages are tracked, so they never have to be processed twice.
 
 #### Usage
-Make sure you've added `UseAppVisualProcessor` and `UseShellNavigation` in your `CreateMobileHostBuilder` on both platform projects:
+Make sure you've added `UseAppVisualProcessor` and `UseShellNavigation` in your `CreateMobileHostBuilder` on both [platform projects](Platform-projects):
 ```C#
 public IAppHostBuilder CreateMobileHostBuilder() =>
     AppHost
@@ -19,7 +19,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
         .UseAppVisualProcessor()
         .UseShellNavigation();
 ```
-Also make sure you have `services.AddVisualProcessingCore()` call under `ConfigureServices` method of your `Startup.cs` file.
+Also make sure you have `services.AddVisualProcessingCore()` call under `ConfigureServices` method of your [Startup](Startup-class) file.
 
 Derive from `HostedShell` control:
 ```XAML
@@ -38,9 +38,9 @@ public partial class YourShell : HostedShell
         InitializeComponent();
 }
 ```
-Now you can setup your Shell!
+Now you can setup your `Shell`!
 
-Don't forget to register this class under `ConfigureServices` method in `Startup.cs`:
+Don't forget to register this class under `ConfigureServices` method in [Startup](Startup-class):
 ```C#
 //...
 services.AddSingleton<YourShell>();
@@ -63,17 +63,17 @@ Consume this custom template as following:
     </ShellContent.ContentTemplate>
 </ShellContent>
 ```
-Both `MemorizedDataTemplate` and `TypeWrapper` types are available from the `AppHosting.Xamarin.Forms` library.
+Both `MemorizedDataTemplate` and [TypeWrapper](Type-wrapper) types are available from the `AppHosting.Xamarin.Forms` library.
 
 ### `HostedTabbedPage`
-This is the derival of existing `Xamarin.Forms.TabbedPage` component. This implementation lacks of a public parameterless contructor in a purpose. Instead, an instance of `IAppVisualProcessor` should be provided to power the processing action. It is recommended that you derive from the `HostedTabbedPage` and register your own definition in your `Startup.cs` class.
+This is the derival of existing `Xamarin.Forms.TabbedPage` component. This implementation lacks of a public parameterless contructor in a purpose. Instead, an instance of [IAppVisualProcessor](Application-visual-processing) should be provided to power the processing action. It is recommended that you derive from the `HostedTabbedPage` and register your own definition in your [Startup](Startup-class) class.
 
-> Processing action takes place for the HostedTabbedPage at the time of children pages population.
+> Processing action takes place for the `HostedTabbedPage` at the time of children pages population.
 
 > Processed pages are tracked, so they never have to be processed twice.
 
 #### Usage
-Make sure you've added `UseAppVisualProcessor` and `UseLegacyTabbedNavigation` in your `CreateMobileHostBuilder` on both platform projects:
+Make sure you've added `UseAppVisualProcessor` and `UseLegacyTabbedNavigation` in your `CreateMobileHostBuilder` on both [platform projects](Platform-projects):
 ```C#
 public IAppHostBuilder CreateMobileHostBuilder() =>
     AppHost
@@ -81,7 +81,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
         .UseAppVisualProcessor()
         .UseLegacyTabbedNavigation();
 ```
-Also make sure you have `services.AddVisualProcessingCore()` call under `ConfigureServices` method of your `Startup.cs` file.
+Also make sure you have `services.AddVisualProcessingCore()` call under `ConfigureServices` method of your [Startup](Startup-class) file.
 
 Derive from `HostedTabbedPage` control:
 ```XAML
@@ -100,9 +100,9 @@ public partial class YourTabbedPage : HostedTabbedPage
         InitializeComponent();
 }
 ```
-Now you can setup your TabbedPage!
+Now you can setup your `TabbedPage`!
 
-Don't forget to register this class under `ConfigureServices` method in `Startup.cs`:
+Don't forget to register this class under `ConfigureServices` method in [Startup](Startup-class):
 ```C#
 //...
 services.AddSingleton<YourTabbedPage>();
