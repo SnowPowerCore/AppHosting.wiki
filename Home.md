@@ -16,3 +16,5 @@ Follow the structured navigation pipeline below:
    - [Application visual processing](Application-visual-processing)
    - [Shared application class](Shared-application-class)
    - [Navigation services](Navigation-services)
+
+      ↓↓↓
