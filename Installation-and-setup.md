@@ -5,6 +5,6 @@ Visit the Nuget Package Manager in your IDE. Search and add the following packag
 * [AppHosting.Xamarin.Forms](https://www.nuget.org/packages/AppHosting.Xamarin.Forms/)
 > Read more about their structure [here](Project-structure).
 
-<ins>You only need those packages under your shared .NET Standard project.</ins>
+<u>You only need those packages under your shared .NET Standard project.</u>
 
 Head to the [platform projects](Platform-projects) page to start working with this library.
