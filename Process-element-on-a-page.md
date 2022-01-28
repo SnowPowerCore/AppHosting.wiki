@@ -3,7 +3,7 @@ A `BindingContext` attribute's overload is suggested for the main class instead 
 
 > You would need an `x:Name` tag for your `View` derival in order to pass it into the attribute.
 
-> Because you're setting up a `View` derival page component, certain attributes, that can be applied to a `Page`, won't work here (for example: `PageAppearing` and `PageDisappearing`).
+> Because you're setting it up for a `View` derival page component, certain attributes, that can be applied to a `Page`, won't work here (for example: `PageAppearing` and `PageDisappearing`).
 
 > For the situations when you need to display a collection of data, a different approach is suggested.
 
