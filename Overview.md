@@ -24,9 +24,33 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
 ```
 
 ### Startup class
+Refer to [App startup in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/startup?view=aspnetcore-5.0). `AppHosting` library introduces the same [Startup](Startup-class) class with additional `Xamarin.Forms` integration related methods.
 
-### Configuration
-Navigate to [Configuration](Configuration) page for information.
+Sample `Startup.cs` file:
+```C#
+public class Startup : IAppStartup
+{
+    public void ConfigureServices(IServiceCollection services)
+    {
+        //...
+    }
 
-### Content root
-By default, `AppHosting` uses current application directory as a content root directory. This is recommended behaviour, especially for iOS platform.
+    public void ConfigurePage(IPageBuilder pageProcessing)
+    {
+        //...
+    }
+
+    public void ConfigureElement(IElementBuilder elementProcessing)
+    {
+        //...
+    }
+
+    public void RegisterRoutes()
+    {
+        //...
+    }
+}
+```
+
+### Middleware-based page & view component processing
+This is similar to [ASP.NET Core Middlewares](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware), but designed for a page & view component processing. This feature enables you to write `middleware` as modules and attach those modules on-demand.
