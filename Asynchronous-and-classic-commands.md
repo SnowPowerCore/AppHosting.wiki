@@ -1,4 +1,4 @@
-### Asynchronous and classic commands middleware
+## Introduction
 This library simplifies and provides new way to setup a communication between UI and ViewModel commanding interface. It looks for any decoration attributes on the element and assigns specified variants of the command based on the information provided in them.
 
 #### Usage
