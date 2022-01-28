@@ -25,5 +25,6 @@ Now to the things you may consider as bad:
 * Asynchronous start for the Android platform;
 * Ability to extract your main page assign from the constructor to the `OnStart` method of your [application](Shared-application-class) class;
 * Page and view component processing takes place only once.
+You may also abandon the attributes system at all to minimize the reflection usage for page and view components processing.
 
 **Migrating your existing architecture** - if you already have a project. This may be painful, requires time and heavily depends on how you structured your existing code. Although, it is common for this kind of "architecture-reimagined" libraries.
