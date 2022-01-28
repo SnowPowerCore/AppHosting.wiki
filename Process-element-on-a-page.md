@@ -5,7 +5,7 @@ A `BindingContext` attribute's overload is suggested for the main class instead 
 
 > Because you're setting it up for a `View` derival page component, certain attributes, that can be applied to a `Page`, won't work here (for example: `PageAppearing` and `PageDisappearing`).
 
-> For the situations when you need to display a collection of data, [this](Enhancing-collection's-items) approach is suggested.
+> For the situations when you need to process each item in the collection of data, [this](Enhancing-collection's-items) approach is suggested.
 
 #### Usage
 ```C#
