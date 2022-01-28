@@ -1,15 +1,15 @@
-### Page appearing & page disappearing middleware
+## Introduction
 This middleware involves setting up page appearing & page disappearing behaviour. It looks for any decoration attribute on the page and retrieves particular delegate by name from the current binding context environment. Ensure your binding context type is already set & method you're referring to - exists.
 
 #### Usage
-To fuel the page appearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
+To fuel the page appearing processing, consume middleware by specifying the following extension method in your [Startup](Startup-class) class' `ConfigurePage` method:
 ```C#
 //...
 pageProcessing.AssignPageAppearing();
 //...
 ```
 
-To fuel the page disappearing processing, consume middleware by specifying the following extension method in your `Startup` class' `ConfigurePage` method:
+To fuel the page disappearing processing, consume middleware by specifying the following extension method in your [Startup](Startup-class) class' `ConfigurePage` method:
 ```C#
 //...
 pageProcessing.AssignPageDisappearing();
