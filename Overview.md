@@ -53,4 +53,4 @@ public class Startup : IAppStartup
 ```
 
 ### Middleware-based page & view component processing
-This is similar to [ASP.NET Core Middlewares](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware), but designed for a page & view component processing. This feature enables you to write `middleware` as modules and attach those modules on-demand.
+This is similar to [ASP.NET Core Middlewares](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware), but designed for a page & view component processing. This feature enables you to write `middlewares` as modules and attach those modules on-demand.
