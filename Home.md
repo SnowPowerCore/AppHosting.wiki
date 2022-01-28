@@ -11,10 +11,10 @@ Follow the structured navigation pipeline below:
       ↓↓↓
 2. Fundamentals
    - [Platform projects](Platform-projects)
-   - [Configuration](Configuration)
+   - [Shared application class](Shared-application-class)
    - [Startup class](Startup-class)
    - [Application visual processing](Application-visual-processing)
-   - [Shared application class](Shared-application-class)
    - [Navigation services](Navigation-services)
+   - [Configuration](Configuration)
 
       ↓↓↓
