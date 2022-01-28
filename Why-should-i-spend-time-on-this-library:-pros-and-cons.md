@@ -18,7 +18,7 @@ Implementing more **asynchronous code** where possible is the big background ide
 
 Now to the things you may consider as bad:
 
-**ASP.NET Core Host system** - depends on whether you like the approach, or not: for some developers it may be too heavy solution. Although, `Microsoft's Dependency Container` is considered as a reasonably fast container from all available ones: [benchmarks](https://github.com/danielpalme/IocPerformance).
+**ASP.NET Core Host system** - depends on whether you like the approach, or not: for some developers it may be too heavy solution. Although, `Microsoft's Dependency Container` is considered as a reasonably fast container from all available options: [benchmarks](https://github.com/danielpalme/IocPerformance).
 
 **Reflection** - it is being used in this library along with the `Host` and `HostBuilder` system in the `ASP.NET Core`. There are some techniques applied for direct & indirect minimization of the impact of a reflection usage:
 * [Startup](Startup-class) class derives from the `IAppStartup` interface (no extra process of determining and building each method in this class is involved, in comparison with `ASP.NET Core`, where you may leave your `Startup.cs` without any interface inherit);
