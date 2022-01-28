@@ -27,3 +27,5 @@ public AnyService(IConfiguration configuration)
     _appName = configuration["ApplicationName"];
 }
 ```
+
+> Please, do not store any sensitive information inside of your `appsettings` files. They are simply insecure and can be read extremely easy. For the purpose of storing your passwords or database connection strings, consider using different solutions like `Azure Key Vault`.
