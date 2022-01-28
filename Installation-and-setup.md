@@ -1,4 +1,4 @@
-Visit the Nuget Package Manager in your IDE. Search and add the following packages:
+Visit the `Nuget Package Manager` in your IDE. Search and add the following packages:
 * [AppHosting.Abstractions](https://www.nuget.org/packages/AppHosting.Abstractions/)
 * [AppHosting.Hosting](https://www.nuget.org/packages/AppHosting.Hosting/)
 * [AppHosting.Xamarin.Forms.Abstractions](https://www.nuget.org/packages/AppHosting.Xamarin.Forms.Abstractions/)
