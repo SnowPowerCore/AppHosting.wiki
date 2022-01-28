@@ -1,4 +1,4 @@
-### Binding context middleware
+## Introduction
 This middleware involves setting up your element's binding context. It looks for any decoration attribute on the element and retrieves binding context from the container. Ensure your binding context type is registered in your `ConfigureServices` method.
 
 #### Usage
