@@ -1,5 +1,5 @@
 ## Introduction
-Platform-specific project is an entry point where initialization of `AppHosting` happens. You create your `IAppHostBuilder` there (register services, connect an app visual processor, link proper navigation provider), build it and start.
+Platform-specific project is an entry point where initialization of `AppHosting` happens. You create your `IAppHostBuilder` there (register [services](Startup-class), connect an [app visual processor](Application-visual-processing), link proper [navigation provider](Navigation-services)), build it and start.
 
 ### Android
 Use `MainActivity.cs` file of your Android project (or any file that you decorate with `[Activity]` attribute).
@@ -14,7 +14,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
             .UseAppVisualProcessor()
             .UseLegacyTabbedNavigation();
 ```
-`CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
+`CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also, it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
 After managing `CreateDefaultAppBuilder` method, visit `OnCreate` method and modify it as following:
@@ -32,7 +32,7 @@ var appHost = CreateMobileHostBuilder().Build();
 LoadApplication(
     await appHost.StartAsync<App>().ConfigureAwait(false));
 ```
-> You pass a generic type of your application class into the `StartAsync` method. In this case it's `App.xaml.cs`'s type.
+> You should pass a generic type of your application class into the `StartAsync` method. In this case it's your [Application](Shared-application-class) class's type.
 
 #### Android's synchronous host start
 You are free to use the synchronous version `appHost.Start<App>()`. Although, it's `StartAsync` anyway that's being called under the hood when you consume the sync version:
@@ -54,7 +54,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
             .UseAppVisualProcessor()
             .UseLegacyTabbedNavigation();
 ```
-Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup) page).
+Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
 After managing `CreateDefaultAppBuilder` method, visit `FinishedLaunching` method and modify it as following:
@@ -65,7 +65,7 @@ LoadApplication(appHost.Start<App>());
 
 return base.FinishedLaunching(app, options);
 ```
-> You pass a generic type of your application class into the `Start` method. In this case it's `App.xaml.cs`'s type.
+> You pass a generic type of your application class into the `Start` method. In this case it's your [Application](Shared-application-class) class's type.
 
 ### Platform-specific service configuration
 Feel free to register your native services implementations by providing an additional delegate into the `ConfigureServices` method of `IAppHostBuilder`. An example of common services registered:
