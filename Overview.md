@@ -5,7 +5,7 @@ This project aims to help you build a better architecture by delivering addition
 ### Host
 Refer to the [ASP.NET Core overview - Host](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/#host) part. `AppHosting` behaves the same, with some additional processing involved (page & element building mechanisms, routes registering).
 
-You can setup host initialization in your platform-specific project. Example of Android's `MainActivity.cs` host part:
+You can setup host initialization in your [platform-specific](Platform-projects) project. Example of Android's `MainActivity.cs` host part:
 ```C#
 protected override async void OnCreate(Bundle savedInstanceState)
 {
