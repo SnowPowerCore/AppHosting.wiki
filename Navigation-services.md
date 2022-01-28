@@ -31,7 +31,7 @@ Based on your decision, `INavigationService` interface will be linked with a dif
 Consume `INavigationService` wherever you want to perform navigation.
 
 ### Initializing with main page
-Both schemes provide a convenient `DetermineAndSetMainPage` method. Visit your App.xaml.cs class and add it in your `OnStart` method. Provide your main page type as a generic type to this method. Example below:
+Both schemes provide a convenient `DetermineAndSetMainPage` method. Visit your [Application](Shared-application-class) class and add it in your `OnStart` method. Provide your main page type as a generic type to this method. Example below:
 ```C#
 protected override void OnStart()
 {
@@ -44,10 +44,10 @@ protected override void OnStart()
     //...
 }
 ```
-> Note that this `AppTabbedPage` type should be registered in your `Startup.cs` file `ConfigureServices` method. You may register it as a singleton.
+> Note that this `AppTabbedPage` type should be registered in your [Startup](Startup-class) file `ConfigureServices` method. You may register it as a singleton.
 
 ### Registering routes
-In order for the navigation service to work further than just showing the main page, we need to define pages we have in application. Head to the `Startup.cs` file of your project and visit `RegisterRoutes` method. You can register new page by calling `Routing.RegisterRoute("otherPage", typeof(OtherPage))`. Check out the example below:
+In order for the navigation service to work further than just showing the main page, we need to define pages we have in application. Head to the [Startup](Startup-class) file of your project and visit `RegisterRoutes` method. You can register new page by calling `Routing.RegisterRoute("otherPage", typeof(OtherPage))`. Check out the example below:
 ```C#
 public void RegisterRoutes()
 {
@@ -58,10 +58,10 @@ public void RegisterRoutes()
 
 ### Navigating to a page
 It's fairly easy. Inject an `INavigationService` service to any place you want to perform navigation and call for `_navigation.NavigateToPageAsync("otherPage")`.
-> Just a reminder: "otherPage" route should be registered in your `Startup.cs` class `RegisterRoutes` method.
+> Just a reminder: "otherPage" route should be registered in your [Startup](Startup-class) class' `RegisterRoutes` method.
 
 ### Navigating to a page and passing data
-Read the ["shell's" way on that](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/shell/navigation#pass-data), because It is mostly the same. If you are passing a complex object, you should definitely serialize it and escape the generated string. Perform this reversed to get your object back on the page you're navigating to. Following example demonstrates, how you can pass object from a `ViewModel` to other page without any problems:
+Read the ["shell's" way on that](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/shell/navigation#pass-data), because It is mostly the same. If you are passing a complex object, you should definitely serialize it and escape the generated string. Perform this reversed to get your object back on the page you're navigating to. Following example demonstrates, how you can pass object from a `ViewModel` to the other page without any problems:
 ```C#
 //AnyViewModel.cs
 public Task NavigateToDetailsPageAsync(Apple data)
@@ -92,4 +92,4 @@ Just call `_navigation.NavigateBackAsync()`.
 Just call `_navigation.NavigateToRootAsync()`.
 
 ### Switching main page
-You may want to perform that when you want the whole application scheme to be replaced. Typical example would be to have two different main pages for authenticated & unauthenticated state of the application. In order to replace the entire main page tree, you should call `_navigation.SwitchMainPageAsync<TPage>(instance)` where `TPage` should be a `Xamarin.Forms.Page` derival.
+You may want to perform that when you want the whole application scheme to be replaced. Typical example would be to have two different page stacks for authenticated & unauthenticated state of the application. In order to replace the entire main page tree, you should call `_navigation.SwitchMainPageAsync<TPage>(instance)` where `TPage` should be a `Xamarin.Forms.Page` derival.
