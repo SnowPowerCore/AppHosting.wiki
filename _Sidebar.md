@@ -3,7 +3,7 @@ Meet this library
    - [Project structure](Project-structure)
    - [Installation and setup](Installation-and-setup)
 
-        ↓
+      ↓↓↓
 
 Fundamentals
    - [Platform projects](Platform-projects)
@@ -13,7 +13,7 @@ Fundamentals
    - [Navigation services](Navigation-services)
    - [Configuration](Configuration)
 
-        ↓
+      ↓↓↓
 
 Features
    - [Hosted shell & tabbed page](Hosted-shell-&-tabbed-page)
@@ -23,7 +23,7 @@ Features
    - [Process element on a page](Process-element-on-a-page)
    - [Enhancing collection's items](Enhancing-collection's-items)
 
-        ↓
+      ↓↓↓
 
 Additional
 
