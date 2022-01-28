@@ -1,3 +1,4 @@
+## Introduction
 Goal of this library is to introduce every Xamarin.Forms developer to the world of `ASP.NET Core` platform, with some additional integration involved to end up having modular and transparent architecture with full control over the things with no compromise on the fundamentals of `Xamarin.Forms`. Read the [overview](Overview) page to get acquainted with the features of this library. You may also simply look at the right sidebar to meet the possibilities by the titles.
 
 > Attention: the following section may describe subjective opinion!
