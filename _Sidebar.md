@@ -25,6 +25,6 @@
 
 ***
 
-#### *Additional*
+#### _Additional_
 
    - [Type wrapper](Type-wrapper)
