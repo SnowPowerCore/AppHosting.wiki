@@ -30,7 +30,6 @@ Follow the structured navigation pipeline below:
    - [Process element on a page](Process-element-on-a-page)
    - [Enhancing collection's items](Enhancing-collection's-items)
 
-      ↓↓↓
 4. Additional
 
    - [Type wrapper](Type-wrapper)
