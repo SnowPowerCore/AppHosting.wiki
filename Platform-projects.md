@@ -32,7 +32,7 @@ var appHost = CreateMobileHostBuilder().Build();
 LoadApplication(
     await appHost.StartAsync<App>().ConfigureAwait(false));
 ```
-> You should pass a generic type of your application class into the `StartAsync` method. In this case it's your [Application](Shared-application-class) class's type.
+> You should pass a generic type of your application class into the `StartAsync` method. In this case it's your [Application](Shared-application-class) class' type.
 
 #### Android's synchronous host start
 You are free to use the synchronous version `appHost.Start<App>()`. Although, it's `StartAsync` anyway that's being called under the hood when you consume the sync version:
@@ -65,7 +65,7 @@ LoadApplication(appHost.Start<App>());
 
 return base.FinishedLaunching(app, options);
 ```
-> You pass a generic type of your application class into the `Start` method. In this case it's your [Application](Shared-application-class) class's type.
+> You pass a generic type of your application class into the `Start` method. In this case it's your [Application](Shared-application-class) class' type.
 
 ### Platform-specific service configuration
 Feel free to register your native services implementations by providing an additional delegate into the `ConfigureServices` method of `IAppHostBuilder`. An example of common services registered:
