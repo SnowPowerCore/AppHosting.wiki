@@ -23,6 +23,7 @@ Follow the structured navigation pipeline below:
 
       ↓↓↓
 ### 3. Features
+
    - [Hosted shell & tabbed page](Hosted-shell-&-tabbed-page)
    - [Binding context](Binding-context)
    - [Page appearing & page disappearing](Page-appearing-&-page-disappearing)
