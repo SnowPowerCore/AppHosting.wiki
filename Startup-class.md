@@ -57,7 +57,7 @@ public class Startup : IAppStartup
         }
 }
 ```
-This `Startup` class has a slight difference with the one, that is packed with `ASP.NET Core` template: you must derive from `IAppStartup` type. This is considered as a mandatory thing for this library, because of performance increase. Classic, "true" `ASP.NET Core` variant hugely consumes reflection, making this class modular and dynamic, but also introducing unnecessary and heavy additional steps to form the instance of `Startup` class here in mobile architecture. Although, i should mention, that you're also able to derive from `IStartup` interface in `ASP.NET Core`.
+This `Startup` class has a slight difference with the one, that is packed with `ASP.NET Core` template: you must derive from `IAppStartup` type. This is considered as a mandatory thing for this library, because of performance aspect. Classic, "true" `ASP.NET Core` variant hugely consumes reflection, making this class modular and dynamic, but also introducing unnecessary and heavy additional steps to form the instance of `Startup` class here in mobile architecture. Although, i should mention, that you're also able to derive from `IStartup` interface in `ASP.NET Core`.
 
 ### Dependency injection (services)
 Just like `ASP.NET Core`, you can register your services using `ConfigureServices` method.
