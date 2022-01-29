@@ -58,3 +58,6 @@ This is similar to [ASP.NET Core Middlewares](https://docs.microsoft.com/en-us/a
 A couple of use-cases can help you understand this idea:
 - Custom authentication middleware that is attached to pages and checks each time page is appearing that the current user is logged in, or not. If not, it swaps the main page with `UnauthorizedShell`, otherwise - with `AuthorizedShell`;
 - Custom Bluetooth module that integrates into page's `ViewModel` and activates certain methods as you connect a device, send or receive data or encounter an error.
+
+### New commands attaching approach
+Instead of having `ICommand` in your `ViewModel` and bind to it from the page, you may use [new commanding approach](Asynchronous-and-classic-commands) and define your commands in the code-behind class of your page or element.
