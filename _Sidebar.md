@@ -1,11 +1,11 @@
-**Meet this library**
+### **Meet this library**
    - [Overview](Overview)
    - [Project structure](Project-structure)
    - [Installation and setup](Installation-and-setup)
 
 ***
 
-**Fundamentals**
+### **Fundamentals**
    - [Platform projects](Platform-projects)
    - [Shared application class](Shared-application-class)
    - [Startup class](Startup-class)
@@ -15,7 +15,7 @@
 
 ***
 
-**Features**
+### **Features**
    - [Hosted shell & tabbed page](Hosted-shell-&-tabbed-page)
    - [Binding context](Binding-context)
    - [Page appearing & page disappearing](Page-appearing-&-page-disappearing)
@@ -25,6 +25,6 @@
 
 ***
 
-*Additional*
+#### *Additional*
 
    - [Type wrapper](Type-wrapper)
