@@ -14,7 +14,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
             .UseAppVisualProcessor()
             .UseLegacyTabbedNavigation();
 ```
-`CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also, it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
+`CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **configuration**, **default console logging**, **default service provider**. Also, it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
 After managing `CreateDefaultAppBuilder` method, visit `OnCreate` method and modify it as following:
@@ -54,7 +54,7 @@ public IAppHostBuilder CreateMobileHostBuilder() =>
             .UseAppVisualProcessor()
             .UseLegacyTabbedNavigation();
 ```
-Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **current environment** (requires your input on this, head to the [Environments](Environments) page), **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
+Just like with Android, here `CreateDefaultAppBuilder` creates `IAppHostBuilder` with pre-configured parts: **content root**, **configuration**, **default console logging**, **default service provider**. Also it consumes **startup** file (for more information, visit [Startup](Startup-class) page).
 Here, we also setup native services, by passing `Action<IServiceCollection>` delegate and connect more stuff.
 
 After managing `CreateDefaultAppBuilder` method, visit `FinishedLaunching` method and modify it as following:
