@@ -7,13 +7,13 @@ Thank you for putting interest in this library.
 ***
 
 Follow the structured navigation pipeline below:
-1. Meet this library
+### 1. Meet this library
    - [Overview](Overview)
    - [Project structure](Project-structure)
    - [Installation and setup](Installation-and-setup)
 
       ↓↓↓
-2. Fundamentals
+### 2. Fundamentals
    - [Platform projects](Platform-projects)
    - [Shared application class](Shared-application-class)
    - [Startup class](Startup-class)
@@ -22,7 +22,7 @@ Follow the structured navigation pipeline below:
    - [Configuration](Configuration)
 
       ↓↓↓
-3. Features
+### 3. Features
    - [Hosted shell & tabbed page](Hosted-shell-&-tabbed-page)
    - [Binding context](Binding-context)
    - [Page appearing & page disappearing](Page-appearing-&-page-disappearing)
@@ -30,6 +30,6 @@ Follow the structured navigation pipeline below:
    - [Process element on a page](Process-element-on-a-page)
    - [Enhancing collection's items](Enhancing-collection's-items)
 
-4. Additional
+#### 4. Additional
 
    - [Type wrapper](Type-wrapper)
