@@ -23,4 +23,4 @@ should become like that
 public Apple SelectedApple { get; set; }
 ```
 
-By default, you end up having all the properties in the class packed with notification logic at the compile time. If you don't want to notify certain properties, you may flag them with `[DoNotNotify]`. Read more about this absolutely amazing library [here](https://github.com/Fody/PropertyChanged/wiki).
+By default, you'll end up having all the properties in the class packed with notification logic at the compile time. If you don't want to notify certain properties, you may flag them with `[DoNotNotify]`. Read more about this absolutely amazing library [here](https://github.com/Fody/PropertyChanged/wiki).
