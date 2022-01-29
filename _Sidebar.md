@@ -11,6 +11,7 @@
    - [Startup class](Startup-class)
    - [Application visual processing](Application-visual-processing)
    - [Navigation services](Navigation-services)
+   - [ViewModel](Viewmodel)
    - [Configuration](Configuration)
 
 ***
