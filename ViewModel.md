@@ -46,7 +46,7 @@ becomes
 ```
 
 ### Constructor injection
-If you use built-in [navigation provider](Navigation-services) and [\[BindingContext\]](Binding-context) system attached on a particular page, you're able to retrieve dependencies of your `ViewModel` right from the constructor.
+If you use built-in [navigation provider](Navigation-services) and [binding context](Binding-context) system attached on a particular page, you're able to retrieve dependencies of your `ViewModel` right from the constructor.
 
 Example:
 ```C#
@@ -62,7 +62,7 @@ public AnyViewModel(IApplicationService application,
 ```
 
 ### Page appearing & page disappearing from a `ViewModel` standpoint
-If you use [\[PageAppearing\]](Page-appearing-&-page-disappearing) and/or [\[PageDisappearing\]](Page-appearing-&-page-disappearing) system, the only thing you need to do on the `ViewModel` side is to introduce new method and link it on a particular page where you define the attribute. Also, you may have multiple appearing and disappearing methods in your `ViewModel` if you re-use it for multiple pages.
+If you use [page appearing](Page-appearing-&-page-disappearing) and/or [page disappearing](Page-appearing-&-page-disappearing) system, the only thing you need to do on the `ViewModel` side is to introduce new method and link it on a particular page where you define the attribute. Also, you may have multiple appearing and disappearing methods in your `ViewModel` if you re-use it for multiple pages.
 
 Example:
 ```C#
