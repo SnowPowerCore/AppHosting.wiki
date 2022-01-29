@@ -42,7 +42,7 @@ public TApp Start<TApp>() =>
 ```
 
 ### iOS
-Use `AppDelegate.cs` file of your iOS project (or any file that you decorate with `[Register("AppDelegate")]` attribute).
+Use `AppDelegate.cs` file of your iOS project (or any file that you decorate with `[Register]` attribute).
 > You won't be able to start your `IAppHost` truly asynchronous way on iOS.
 
 First, provide a method `CreateMobileHostBuilder` to create `IAppHostBuilder`. Example of such method is:
