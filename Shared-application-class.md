@@ -27,15 +27,11 @@ Notifying application host about state changes is necessary for proper hosted se
 protected override void OnResume()
 {
     _appHostLifetime.NotifyResuming();
-
-    base.OnResume();
 }
 
 protected override void OnSleep()
 {
     _appHostLifetime.NotifySleeping();
-
-    base.OnSleep();
 }
 ```
 
