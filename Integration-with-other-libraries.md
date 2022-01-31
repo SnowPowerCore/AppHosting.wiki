@@ -1,5 +1,5 @@
 ## Introduction
-Because this library features `.NET Generic Host`, it is possible to use any other third-party tool you'd normally meet in the classic `ASP.NET Core` or `.NET Core` project. This topic will cover some of the popular extra libraries, such as [Refit](https://github.com/reactiveui/refit), [Polly](https://github.com/App-vNext/Polly) and [LazyCache](https://github.com/alastairtree/LazyCache).
+Because this library works on top of the `.NET Generic Host`, it is possible to use any other third-party tool you'd normally meet in the classic `ASP.NET Core` or `.NET Core` project. This topic will cover some of the popular extra libraries, such as [Refit](https://github.com/reactiveui/refit), [Polly](https://github.com/App-vNext/Polly) and [LazyCache](https://github.com/alastairtree/LazyCache).
 
 ### [Refit](https://github.com/reactiveui/refit)
 Refit helps you to organize your API endpoints in a declaractive, absolutely readable and maintainable way.
