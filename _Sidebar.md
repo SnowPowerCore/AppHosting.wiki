@@ -28,4 +28,5 @@
 
 #### _Additional_
 
+   - [Integration with other libraries](Integration-with-other-libraries)
    - [Type wrapper](Type-wrapper)
