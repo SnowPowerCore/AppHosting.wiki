@@ -87,3 +87,53 @@ public class AnyViewModel
     //...
 }
 ```
+
+### [Polly](https://github.com/App-vNext/Polly)
+It is hard to describe the possibilities of this library in one section: this library is big. Polly will help you to write more reliable code by providing various ways of handling certain cases.
+> Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Retry, Circuit Breaker, Timeout, Bulkhead Isolation, Rate-limiting and Fallback in a fluent and thread-safe manner.
+
+We'll get the simplest case for this topic - retrying, but you should definitely check out this library's wiki [more](https://github.com/App-vNext/Polly/wiki).
+Original library's wiki covers the integration with `HttpClientFactory` [here](https://github.com/App-vNext/Polly/wiki/Polly-and-HttpClientFactory).
+
+Again, visit your [Startup](Startup-class) class' `ConfigureServices` method and start adding some calls after `.AddHttpClient(...)` instruction:
+```C#
+var retryPolicy = Policy.Handle<HttpRequestException>()
+    .WaitAndRetryAsync(new[]
+    {
+        TimeSpan.FromSeconds(1),
+        TimeSpan.FromSeconds(5),
+        TimeSpan.FromSeconds(10)
+    }));
+
+services
+    .AddRefitClient<IAnyApi>()
+    .ConfigureHttpClient(c => c.BaseAddress = new Uri("https://anywebsite.com"));
+    .AddPolicyHandler(retryPolicy);
+```
+
+And you're good to consume the API interface with retrying option attached:
+```C#
+//AnyService.cs
+//...
+public class AnyService : IAnyService
+{
+    private readonly IAnyApi _anyApi;
+
+    public AnyService(IAnyApi anyApi)
+    {
+        _anyApi = anyApi;
+    }
+
+    //...
+
+    public async Task<...> Get...ItemsAsync()
+    {
+        var items = await _anyApi.GetItemsAsync<...>()
+            .ConfigureAwait(false);
+
+        return items;
+    }
+
+    //...
+}
+```
