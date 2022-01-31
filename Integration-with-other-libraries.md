@@ -95,7 +95,7 @@ It is hard to describe the possibilities of this library in one section: this li
 We'll get the simplest case for this topic - retrying, but you should definitely check out this library's wiki [more](https://github.com/App-vNext/Polly/wiki).
 Original library's wiki covers the integration with `HttpClientFactory` [here](https://github.com/App-vNext/Polly/wiki/Polly-and-HttpClientFactory).
 
-Again, visit your [Startup](Startup-class) class' `ConfigureServices` method and start adding some calls after `.AddHttpClient(...)` instruction:
+Again, visit your [Startup](Startup-class) class' `ConfigureServices` method and use `.AddPolicyHandler(...)` to attach desired behaviour:
 ```C#
 var retryPolicy = Policy.Handle<HttpRequestException>()
     .WaitAndRetryAsync(new[]
