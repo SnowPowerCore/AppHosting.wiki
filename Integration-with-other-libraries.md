@@ -19,7 +19,7 @@ You're then able to consume this http client by retrieving the attached API inte
 ```C#
 //AnyService.cs
 //...
-public class AnyService
+public class AnyService : IAnyService
 {
     private readonly IAnyApi _anyApi;
 
