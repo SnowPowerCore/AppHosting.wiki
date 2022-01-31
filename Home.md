@@ -39,4 +39,6 @@ Follow the structured navigation pipeline below:
 
 #### 4. Additional
 
+   - [Integration with other libraries](Integration-with-other-libraries)
+
    - [Type wrapper](Type-wrapper)
