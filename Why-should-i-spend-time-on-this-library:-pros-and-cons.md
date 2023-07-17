@@ -5,7 +5,7 @@ Goal of this library is to introduce every Xamarin.Forms developer to the world 
 
 ### Pros
 
-The "best" thing of this library and the main goal is how **`ASP.NET Core`'s `Host`-centric architecture** integrates with `Xamarin.Forms` environment. Developers, who worked with both technologies, can leverage best of both worlds and experience confortable integration where it is expected.
+The "best" thing of this library and the main goal is how **`.NET Core`'s `Host`-centric architecture** integrates with `Xamarin.Forms` environment. Developers, who worked with both technologies, can leverage best of both worlds and experience confortable integration where it is expected.
 
 A good thing is **`attributes`-driven** system, which enables you to quickly attach new functionality to your page or view component. It also follows `AOP` principles and lets you extact common block of logic into the module that gets applied at the runtime (and you control this behaviour).
 
